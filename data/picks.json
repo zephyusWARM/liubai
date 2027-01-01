@@ -1,5 +1,30 @@
 [
  {
+  "title": "Le Hasard (Science et méthode, livre I, chapitre IV)",
+  "url": "https://fr.wikisource.org/wiki/Science_et_m%C3%A9thode/Livre_premier,_%C2%A7_IV",
+  "authors": [
+   "Henri Poincaré"
+  ],
+  "source_name": "Wikisource",
+  "source_url": "https://fr.wikisource.org/",
+  "language": "fr",
+  "published": "1908",
+  "words": 7500,
+  "read_scope": "《科學與方法》第一卷第四章全文,未讀全書",
+  "topic": "偶然的本質",
+  "why_read": "龐加萊追問:如果偶然只是無知,為什麼無知反而能給出正確的預測?他把答案放在微小的起因、複雜的混合與被抹去的初始條件上。",
+  "guide": "從倒立的圓錐、天氣、輪盤一路讀到洗牌,留意每個例子中「什麼被忘掉了」。第九節談陪審團與選舉時他踩了煞車:人會彼此模仿,所以不能照搬機率公式。",
+  "caveat": "部分推理假設機率分布夠平滑,並以宇宙趨向均勻來辯護,今日看來仍是未完全證成的前提;量子層次的隨機也不在視野內。",
+  "question": "你稱為「運氣」的一件事,是起因太小、太複雜,還是你只是沒有去查?",
+  "objection": "他用「世界長久以來趨向均勻」來保證機率曲線平滑,等於先假定了統計規律才去解釋統計規律,循環並未真正解開。",
+  "field": "科學與自然",
+  "daily": true,
+  "id": "pick-30a6b60def18",
+  "total": 23.5,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
   "title": "戦争責任者の問題",
   "url": "https://www.aozora.gr.jp/cards/000231/files/43873_23111.html",
   "authors": [
@@ -77,6 +102,58 @@
   "reviewed_on": "2027-01-01"
  },
  {
+  "title": "電車の混雑について",
+  "url": "https://www.aozora.gr.jp/cards/000042/files/2449_11267.html",
+  "authors": [
+   "寺田寅彦"
+  ],
+  "source_name": "青空文庫",
+  "source_url": "https://www.aozora.gr.jp/",
+  "language": "ja",
+  "published": "1922-09",
+  "words": 7500,
+  "read_scope": "全文",
+  "topic": "排隊與複雜",
+  "why_read": "物理學家拿懷錶站在電車站,說明為什麼你總是搭到擠的那班:誤點的車會越來越擠、越擠越慢,而你隨機到站時,本來就更可能落在長間隔裡,等到的正是那班車。",
+  "guide": "先讀他如何推出「晚一點的車會更晚」這個自我放大的循環,再看實測數字怎樣支持推論。最巧妙的是後半:長間隔的次數雖少,占去的時間卻多,所以班次間隔的統計,和乘客實際碰上的間隔,是兩回事。",
+  "caveat": "文中只列出一晚、一站、三十八個間隔的紀錄,其他觀測只說趨勢相似;理論也作了簡化,沒有計入下車人數與現代的班距控制。",
+  "question": "你日常抱怨的「總是這樣」,有多少是因為你更容易落在大的、久的、擠的那一邊?",
+  "objection": "「等下一班」只在多數人不照做時才有效;若人人都等,空車也會變擠,真正的解法在調度,不在乘客的修養。",
+  "field": "科學與自然",
+  "daily": true,
+  "id": "pick-eb2bed8f7380",
+  "total": 23.5,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "Scott And Scurvy",
+  "url": "https://idlewords.com/2010/03/scott_and_scurvy.htm",
+  "authors": [
+   "Maciej Cegłowski"
+  ],
+  "source_name": "Idle Words",
+  "source_url": "https://idlewords.com/",
+  "language": "en",
+  "published": "2010-03-06",
+  "words": 5300,
+  "read_scope": "全文",
+  "topic": "知識的遺失",
+  "why_read": "壞血病的解藥已寫進海軍制度,後來卻又失傳:檸檬換成效力低得多的萊姆,快速的汽船又遮住了失效,直到極地探險才付出代價。",
+  "guide": "讀的時候把每一步都當成當時的合理決定,你會發現沒有人特別愚蠢。特別留意錯誤的理論也曾作出正確預測,以及巴氏消毒這項進步怎樣帶來新的嬰兒壞血病。",
+  "caveat": "作者不是專業史家,出處標示不多,年代也有小誤:史考特首次南極遠征始於 1901 年,不是文中說的 1903 年。極點隊是否患壞血病只有間接證據,結尾對憂鬱症、自閉症等的推想也較薄弱。",
+  "question": "你的團隊裡有哪個一直有效的做法,其實已沒有人知道它為什麼有效?",
+  "objection": "「知識遺失」的說法可能太整齊:當時的人從未掌握機制,只有一條碰巧有效的規則,失去的也許不是知識,而是運氣。",
+  "field": "科學與自然",
+  "daily": true,
+  "id": "pick-3ac6c71e81c3",
+  "total": 23.0,
+  "content_notes": [
+   "含疾病症狀、動物死亡與探險隊員死亡的描述。"
+  ],
+  "reviewed_on": "2027-01-01"
+ },
+ {
   "title": "封建論",
   "url": "https://zh.wikisource.org/wiki/封建論_(柳宗元)",
   "authors": [
@@ -99,6 +176,33 @@
   "id": "pick-6f69f139562e",
   "total": 23.0,
   "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "立春の卵",
+  "url": "https://www.aozora.gr.jp/cards/001569/files/53208_49866.html",
+  "authors": [
+   "中谷宇吉郎"
+  ],
+  "source_name": "青空文庫",
+  "source_url": "https://www.aozora.gr.jp/",
+  "language": "ja",
+  "published": "1947-04-01",
+  "words": 8300,
+  "read_scope": "全文",
+  "topic": "常識的盲點",
+  "why_read": "各國報紙爭報立春才能把雞蛋立起來,中谷動手一試,發現雞蛋任何一天都能立;真正奇怪的是,大家早就認定不可能,所以沒有人試。",
+  "guide": "先看各路專家如何替一個不存在的現象想出漂亮解釋,再看他請同事用顯微鏡量蛋殼的凹凸,算出容許的傾斜只有一度左右。結尾把一顆蛋推到整個人類認識的盲點,分寸拿得很好。",
+  "caveat": "他說長久以來無人知道雞蛋能立,恐怕言過其實;文中的量測也只用了很少的蛋。",
+  "question": "有什麼事你從沒試過,只因為所有人都說做不到?",
+  "objection": "文中氣象台技師早就說過雞蛋隨時可立,可見並非全人類都有盲點;真正的問題或許是知道的人沒有把話說清楚。",
+  "field": "科學與自然",
+  "daily": true,
+  "id": "pick-984bcf0eca3a",
+  "total": 23.0,
+  "content_notes": [
+   "文中支使妻子買蛋、煮蛋的段落帶有當時的性別分工。"
+  ],
   "reviewed_on": "2027-01-01"
  },
  {
@@ -279,6 +383,31 @@
   "reviewed_on": "2027-01-01"
  },
  {
+  "title": "平成26年度 教養学部学位記伝達式 式辞",
+  "url": "https://www.c.u-tokyo.ac.jp/info/about/history/dean/2013-2015/h27.3.25ishii.html",
+  "authors": [
+   "石井洋二郎"
+  ],
+  "source_name": "東京大學教養學部",
+  "source_url": "https://www.c.u-tokyo.ac.jp/",
+  "language": "ja",
+  "published": "2015-03-25",
+  "words": 4000,
+  "read_scope": "全文",
+  "topic": "查證",
+  "why_read": "一句人人會引的校長名言，追到講稿與原著後，連說話的人、引文內容、甚至有沒有說出口都不對。他由此指出：善意的轉述有時比惡意造假更誤導人，而說法一旦被當真，就沒有人再去查原始資料。",
+  "guide": "先自己猜那句名言錯在哪裡，再跟著他一層層往回追。留意結尾：他也要求聽眾去核對他自己剛剛引的話。",
+  "caveat": "這是畢業典禮致詞，以單一案例說理。第三個錯誤（校長當天其實跳過沒念）他也只用「據說」轉述，沒有交代來源；對「什麼時候可以不查」也沒有著墨。",
+  "question": "你最常引用的一句話，你看過它的原始出處嗎？",
+  "objection": "要求懷疑一切、凡事回到一手資料，在實際生活中做不到；更需要學的是判斷哪些來源值得信任，而這篇致詞沒有談。",
+  "field": "研究與學習",
+  "daily": true,
+  "id": "pick-2658594ecf3d",
+  "total": 22.0,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
   "title": "The Trouble with the View from Above",
   "url": "https://www.cato-unbound.org/2010/09/08/james-c-scott/trouble-view-above/",
   "authors": [
@@ -356,6 +485,33 @@
   "reviewed_on": "2027-01-01"
  },
  {
+  "title": "燈下漫筆",
+  "url": "https://zh.wikisource.org/wiki/燈下漫筆",
+  "authors": [
+   "魯迅"
+  ],
+  "source_name": "維基文庫",
+  "source_url": "https://zh.wikisource.org/",
+  "language": "zh-Hant",
+  "published": "1925-05",
+  "words": 3700,
+  "read_scope": "全文（一、二兩節）",
+  "topic": "順從心理",
+  "why_read": "從自己拿貶值鈔票打折換到現銀時的狂喜，推出一個不舒服的機制：先被剝奪、再被歸還一部分，人會感激而不是憤怒。第二節說明等級制如何讓每個人一面受欺、一面有人可欺，因而沒有人想推翻它。",
+  "guide": "注意他如何從一件小事走到整部歷史，每一步跨了多大。第二節的重點是等級如何使人對他人的痛苦失去感覺。",
+  "caveat": "對「中國人」與中國史的概括很全面，沒有史料論證，屬於雜文而非研究；用語帶有當時的國民性論述。",
+  "question": "最近一次讓你鬆一口氣的「恢復」，原本就該是你的嗎？",
+  "objection": "把數千年歷史壓成兩種奴隸時代，看不見反抗、協商與制度改善；人在失序時渴望安定，也可能是合理的求生，而不是奴性。",
+  "field": "社會與制度",
+  "daily": true,
+  "id": "pick-0a8c9b5505ee",
+  "total": 21.5,
+  "content_notes": [
+   "含「吃人」等強烈意象，以及當時對外族的用語"
+  ],
+  "reviewed_on": "2027-01-01"
+ },
+ {
   "title": "g, a Statistical Myth",
   "url": "https://bactra.org/weblog/523.html",
   "authors": [
@@ -406,6 +562,83 @@
   "reviewed_on": "2027-01-01"
  },
  {
+  "title": "The Source of Europe's Mild Climate",
+  "url": "https://ocp.ldeo.columbia.edu/res/div/ocp/gs/pubs/Seager_AmSci_2006.pdf",
+  "authors": [
+   "Richard Seager"
+  ],
+  "source_name": "Lamont-Doherty Earth Observatory, Columbia University",
+  "source_url": "https://ocp.ldeo.columbia.edu/res/div/ocp/gs/",
+  "language": "en",
+  "published": "2006-07",
+  "words": 6000,
+  "read_scope": "全文(圖表僅讀圖說)",
+  "topic": "氣候的迷思",
+  "why_read": "常見的說法是墨西哥灣流讓西歐冬天比北美東岸溫暖得多。西格把兩岸的溫差拆成可計算的部分,發現約一半來自海洋性與大陸性氣候之別,另一半來自洛磯山脈激起的大氣波動。",
+  "guide": "先想一個簡單線索:西雅圖沒有灣流,冬天同樣溫和。再看他如何逐項關掉山脈與洋流來比較,最後讀他追問為何證據早已齊備,迷思卻沒有人推翻。",
+  "caveat": "他解釋的是大西洋兩岸的溫差,不是說洋流毫無作用:關掉海洋輸熱後,模型中的陸地仍會降溫,多半不到三度,挪威以北影響更大。結論倚賴二十多年前的氣候模型,洋流減弱的後果至今仍有不同估計。",
+  "question": "你所在領域的入門教材裡,哪一個解釋其實從未有人拿另一個地方來對照?",
+  "objection": "他推翻的是「大西洋兩岸的溫差來自灣流」,但一般人問的常是「沒有灣流歐洲會不會變冷」;依他自己的模型答案仍是會冷幾度,稱為都市傳說略嫌過頭。",
+  "field": "科學與自然",
+  "daily": true,
+  "id": "pick-b5821820a835",
+  "total": 21.5,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "美與物理學",
+  "url": "https://www.cuhk.edu.hk/ics/21c/media/articles/c040-199702001.pdf",
+  "authors": [
+   "楊振寧"
+  ],
+  "source_name": "二十一世紀雙月刊",
+  "source_url": "https://www.cuhk.edu.hk/ics/21c/",
+  "language": "zh-Hant",
+  "published": "1997-04",
+  "words": 5800,
+  "read_scope": "全文",
+  "topic": "科學風格",
+  "why_read": "同樣做出頂尖理論，狄拉克與海森伯的文風卻天差地遠。楊振寧把差異歸到兩人各自站在「實驗、唯象理論、理論架構、數學」的哪一層，讓「風格」變成可以分析的東西。",
+  "guide": "不必看懂方程式，抓住四個層次和兩人各自的起點即可。後半談數學與物理像兩片只在根部重疊的葉子，是全文的第二個重點。註 9 也值得看：作者承認那條「海森伯方程」並不是海森伯自己寫下的。",
+  "caveat": "只談二十世紀理論物理的頂尖人物，取樣很窄；關於美的判斷來自作者的親身體會，不是可檢驗的結論。",
+  "question": "你的領域有哪幾個層次？你習慣從哪一層開始想問題？",
+  "objection": "用研究層次解釋文風很可能倒果為因：同樣從實驗與唯象理論出發的人也能寫得乾淨俐落，兩個人的對比撐不起一條規律。",
+  "field": "科學與自然",
+  "daily": true,
+  "id": "pick-c970d8528cfe",
+  "total": 21.5,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "千里眼その他",
+  "url": "https://www.aozora.gr.jp/cards/001569/files/53221_49864.html",
+  "authors": [
+   "中谷宇吉郎"
+  ],
+  "source_name": "青空文庫",
+  "source_url": "https://www.aozora.gr.jp/",
+  "language": "ja",
+  "published": "1943-05",
+  "words": 12400,
+  "read_scope": "全文(含後記)",
+  "topic": "偽科學流行",
+  "why_read": "中谷把千里眼熱潮看成一種會傳染的熱病,科學水準高並不能免疫;文章表面談舊事,實際是在戰時勸阻一場有高層背書的煉鐵騙局。",
+  "guide": "正文先談千里眼,再談許多學者投入卻始終無法確證的生物線,只含蓄提到戰時也可能重演。當時的煉鐵騙局要到戰後補寫的附記才說破,讀完附記再回頭看正文,語氣會完全不同。",
+  "caveat": "以熱病作比喻很有力,誰因此獲利卻只在附記點到為止;煉鐵事件的內情主要來自作者與友人一方的說法。文中生物線的研究狀況只到 1930 年代。",
+  "question": "當有人說「別管理論,事實擺在眼前」時,你會先檢查哪一個環節?",
+  "objection": "把輕信比作熱病,等於把責任推給看不見的傳染;他自己的附記卻顯示,官員、商人與發明家各有所圖,利益分析可能比病理比喻更能解釋事件。",
+  "field": "科學與自然",
+  "daily": true,
+  "id": "pick-d19ee0850659",
+  "total": 21.5,
+  "content_notes": [
+   "文中提及當事人自殺與猝死。"
+  ],
+  "reviewed_on": "2027-01-01"
+ },
+ {
   "title": "L’invention mathématique",
   "url": "https://fr.wikisource.org/wiki/Science_et_m%C3%A9thode/Livre_premier,_%C2%A7_III",
   "authors": [
@@ -428,6 +661,60 @@
   "id": "pick-ee3c38290168",
   "total": 21.5,
   "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "Erkenntnis und Irrtum (Kapitel: Erkenntnis und Irrtum)",
+  "url": "https://archive.org/details/erkenntnisundirr00machuoft/page/108/mode/2up",
+  "authors": [
+   "Ernst Mach"
+  ],
+  "source_name": "Internet Archive(多倫多大學圖書館藏本)",
+  "source_url": "http://www.zeno.org/",
+  "language": "de",
+  "published": "1905",
+  "words": 5600,
+  "read_scope": "同名章節全文(1906 年第二版,第 108–125 頁),未讀全書",
+  "topic": "錯誤的來源",
+  "why_read": "馬赫認為認識與錯誤出自同一套心理機制,只有結果能把它們分開;所以錯誤不是故障,而是同一種本領用在了不合適的條件。",
+  "guide": "開頭談動物與聯想較慢,可耐心讀到第十節以後:他拿魔術師的手法來教人做實驗,再以粉筆線催眠母雞的童年往事收尾,親手推翻自己多年來相信的解釋。",
+  "caveat": "用語與例子帶有二十世紀初對原住民的偏見,須以時代文獻看待;以生物效益界定知識,也有把真與有用混在一起的危險。",
+  "question": "你有哪個解釋,是實驗確實成功了,但你從沒試過拿掉其中那條粉筆線?",
+  "objection": "若只有結果能區分認識與錯誤,那麼在結果出現之前,我們便無從說明一個判斷為何較有道理;這個標準解釋了事後,卻幫不了事前。",
+  "field": "科學與自然",
+  "daily": false,
+  "id": "pick-f1229755622a",
+  "total": 21.5,
+  "content_notes": [
+   "含對原住民、障礙者的過時貶抑用語,以及動物實驗與假造殺嬰的故事。"
+  ],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "日喻",
+  "url": "https://zh.wikisource.org/wiki/日喻",
+  "authors": [
+   "蘇軾"
+  ],
+  "source_name": "維基文庫",
+  "source_url": "https://zh.wikisource.org/",
+  "language": "zh-Hant",
+  "published": null,
+  "words": 500,
+  "read_scope": "全文",
+  "topic": "如何求知",
+  "why_read": "沒見過太陽的人靠比喻認識太陽，每換一個比喻就離得更遠。蘇軾用五百字說明兩件事：二手描述會累積誤差，而有些能力只能在長期接觸中自己長出來，無法直接索取。",
+  "guide": "文言但很短，可以讀兩遍。先看比喻怎樣一步步轉錯，再看天天與水為伴的南方人，和只靠問答就下水的北方勇者，怎樣從反面補足。",
+  "caveat": "為當時的科舉風氣與一位應考者而寫，以盲人設喻帶有時代偏見；只有兩個寓言，沒有論證細節。",
+  "question": "你正在學的東西裡，哪一部分其實只學到了「像盤子」或「像蠟燭」？",
+  "objection": "從沒見過的東西也能靠描述與推理認識得很準，現代科學多半如此；錯在比喻沒有校正，不在間接求知本身。",
+  "field": "研究與學習",
+  "daily": true,
+  "id": "pick-f19419b3c434",
+  "total": 21.5,
+  "content_notes": [
+   "以盲人誤認太陽設喻，帶有時代偏見"
+  ],
   "reviewed_on": "2027-01-01"
  },
  {
@@ -531,6 +818,33 @@
   "id": "pick-cde6ef6819b1",
   "total": 21.0,
   "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "The Butterfly Effect",
+  "url": "https://perso.ens-lyon.fr/ghys/articles/butterflyeffect.pdf",
+  "authors": [
+   "Étienne Ghys"
+  ],
+  "source_name": "Étienne Ghys, ENS de Lyon",
+  "source_url": "https://perso.ens-lyon.fr/ghys/",
+  "language": "en",
+  "published": "2012",
+  "words": 8300,
+  "read_scope": "講稿全文",
+  "topic": "混沌與誤傳",
+  "why_read": "大眾記住了蝴蝶能引發龍捲風,卻漏掉羅倫茲更重要的另一半:蝴蝶改變的是事件的先後,而不是長期的統計頻率。",
+  "guide": "前半是觀念史,看龐加萊、阿達馬等人的想法如何沉寂數十年又被重新發現。中段公式較多,可以先抓住「軌跡不可測、統計卻穩定」這個對比,再讀他對數學界溝通失敗的檢討。",
+  "caveat": "中段需要一些動力系統的背景;作者也承認自己對龐加萊有偏愛。簡化模型的性質能否套用到真實大氣,仍是開放問題。",
+  "question": "你正在努力預測的事,是否其實只需要知道它的分布,而不需要知道下一次?",
+  "objection": "統計穩定只在外在條件不變時才有意義;若系統參數本身在漂移,例如氣候正在改變,「預測分布」未必比預測軌跡容易。",
+  "field": "科學與自然",
+  "daily": true,
+  "id": "pick-ebe395f1815e",
+  "total": 21.0,
+  "content_notes": [
+   "中段含微分方程與拓撲術語,可略讀。"
+  ],
   "reviewed_on": "2027-01-01"
  },
  {
@@ -744,6 +1058,56 @@
   "reviewed_on": "2027-01-01"
  },
  {
+  "title": "看電影學統計：p值的陷阱",
+  "url": "https://blog.udn.com/nilnimest/84404190",
+  "authors": [
+   "林澤民"
+  ],
+  "source_name": "林澤民的部落格",
+  "source_url": "https://blog.udn.com/nilnimest",
+  "language": "zh-Hant",
+  "published": "2016-12-08",
+  "words": 14000,
+  "read_scope": "全文，含問答",
+  "topic": "統計推論",
+  "why_read": "把「沒有效果時誤判為顯著的機率」和「已經顯著時其實沒有效果的機率」徹底分開，並算給你看：理論越牽強，同樣顯著的結果越不可信。《班傑明的奇幻旅程》等電影在這裡是真正的推理工具，不只是點綴。",
+  "guide": "遇到條件機率時，先說清楚「在什麼已知之下」。若只讀一段，讀樂透與藥檢的例子，再對照作者談先驗機率的部分。",
+  "caveat": "講稿篇幅長，圖表在純文字中看不到。計算以「p 小於 0.05」這個門檻為準，沒有區分剛好過關與極小的 p 值；先驗機率怎麼估只能粗略處理，p 值幾年內就會退場的預期也沒有成真。",
+  "question": "你上一個「顯著」的結果，在看到資料之前，你認為它成立的機率有多高？",
+  "objection": "把虛無假設當成非真即假、再給一個先驗機率，本身就是可疑的設定：多數效果不會剛好是零，真正該問的是效果多大，而不是假設為真的機率。",
+  "field": "研究與學習",
+  "daily": true,
+  "id": "pick-e442fa863e81",
+  "total": 20.5,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "Univalent Foundations",
+  "url": "https://www.math.ias.edu/vladimir/sites/math.ias.edu.vladimir/files/2014_IAS.pdf",
+  "authors": [
+   "Vladimir Voevodsky"
+  ],
+  "source_name": "Vladimir Voevodsky, Institute for Advanced Study",
+  "source_url": "https://www.math.ias.edu/vladimir/",
+  "language": "en",
+  "published": "2014-03-26",
+  "words": 2570,
+  "read_scope": "演講投影稿全文",
+  "topic": "錯誤與驗證",
+  "why_read": "費爾茲獎得主公開自己的關鍵引理錯了好幾年,許多人讀過、用過卻沒有發現;另一篇論文被提出反例後,他仍長期相信自己是對的。",
+  "guide": "前半幾乎是一份事故報告,值得慢讀:錯誤如何因作者的聲譽而逃過檢查。後半轉向以電腦驗證證明與新的數學基礎,術語較難,可先抓住他為何非換工具不可。",
+  "caveat": "這是演講投影片,文字精簡,後半不易自學;以個人經歷推論整個數學界需要形式化工具,樣本很小。他出錯的引理後來也由較弱的版本補救,應用並未因此倒塌。",
+  "question": "在你的工作裡,有哪些結論之所以沒人再查,只是因為提出的人一向可靠?",
+  "objection": "他的引理雖錯,較弱的版本仍足以支撐所有應用,可見數學社群的容錯能力或許比他擔心的強,未必需要更換整套基礎。",
+  "field": "科學與自然",
+  "daily": true,
+  "id": "pick-157133e64637",
+  "total": 20.0,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
   "title": "Improvised Music after 1950: Afrological and Eurological Perspectives",
   "url": "https://www.jazzstudiesonline.org/files/jso/resources/pdf/22%20Improvised%20Music%20after%201950.pdf",
   "authors": [
@@ -794,6 +1158,31 @@
   "reviewed_on": "2027-01-01"
  },
  {
+  "title": "五四運動與生活世界的變化",
+  "url": "https://www.cuhk.edu.hk/ics/21c/media/articles/c113-200905018.pdf",
+  "authors": [
+   "王汎森"
+  ],
+  "source_name": "二十一世紀雙月刊",
+  "source_url": "https://www.cuhk.edu.hk/ics/21c/",
+  "language": "zh-Hant",
+  "published": "2009-06",
+  "words": 10700,
+  "read_scope": "全文，含註釋",
+  "topic": "思想史",
+  "why_read": "思想怎樣真的改變普通人？王汎森不看宣言，改看新名詞、小說、書店生意與地方菁英的換班，並提醒：連反對新思潮的人，也已經被它重新組織過。",
+  "guide": "第一個重點是不要用後來的左右之分倒看當時。讀到例子時，問它屬於哪一種傳播管道，會比記人名有用。",
+  "caveat": "這是提出研究方向的文章，例證零散，需要一些近代史背景；對「新青年」的描寫大量取材自小說《倪煥之》。PDF 版面有重複的旁註。",
+  "question": "今天哪個新詞改變了你描述自己的方式？",
+  "objection": "若連反對者都算受五四影響，影響就變得無法否證；許多變化在晚清已經開始，文章沒有說明怎樣分辨五四的作用與長期趨勢。",
+  "field": "歷史與文化",
+  "daily": true,
+  "id": "pick-507b5db518d2",
+  "total": 20.0,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
   "title": "What writers really do when they write",
   "url": "https://www.theguardian.com/books/2017/mar/04/what-writers-really-do-when-they-write",
   "authors": [
@@ -839,6 +1228,31 @@
   "field": "文學與語言",
   "daily": true,
   "id": "pick-868e563741f3",
+  "total": 20.0,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "中國知識份子的邊緣化",
+  "url": "https://www.cuhk.edu.hk/ics/21c/media/online/9100057.pdf",
+  "authors": [
+   "余英時"
+  ],
+  "source_name": "二十一世紀",
+  "source_url": "https://www.cuhk.edu.hk/ics/21c/",
+  "language": "zh-Hant",
+  "published": "1991-08",
+  "words": 8100,
+  "read_scope": "全文",
+  "topic": "知識份子",
+  "why_read": "余英時把「士」變成「知識份子」看成結構位置的改變，並區分兩種邊緣化：政治上是被推出去的，文化上卻是自己走出去的，拋下了自己的傳統，又進不了西方的中心。",
+  "guide": "分開追蹤政治與文化兩條線，看它們何時互相加強。也留意他對「誰補上了空出來的中心」的解釋。",
+  "caveat": "作者自稱是未定的提綱，證據多為舉例。反共立場鮮明，討論對象幾乎全是男性菁英。文章原刊 1991 年 8 月號，連結檔案是 2003 年 6 月的網絡版。",
+  "question": "你所屬的群體是被推到邊緣，還是自己走過去的？",
+  "objection": "知識份子失去獨佔地位，也可能是教育普及與職業分化的正常結果；以「士」居中心的時代為基準，會把社會平等化看成衰落。",
+  "field": "歷史與文化",
+  "daily": true,
+  "id": "pick-8c8498a7933f",
   "total": 20.0,
   "content_notes": [],
   "reviewed_on": "2027-01-01"
@@ -1046,6 +1460,33 @@
   "reviewed_on": "2027-01-01"
  },
  {
+  "title": "我剛回來教書的日子——記台大數學系與中研院 1970 年代",
+  "url": "https://www.math.sinica.edu.tw/media/pdf/d421/42103.pdf",
+  "authors": [
+   "黃武雄"
+  ],
+  "source_name": "數學傳播",
+  "source_url": "https://www.math.sinica.edu.tw/mathmedia",
+  "language": "zh-Hant",
+  "published": "2018-03",
+  "words": 15800,
+  "read_scope": "全文",
+  "topic": "數學教育",
+  "why_read": "黃武雄教過連移項都不懂的中年學生學會微積分，由此提出「起惑點」：學不會往往不是天分，而是某個關卡沒過就被推著往前。他也指出教材改革為何總在深淺之間擺盪：每一次只修上一次的毛病，忘了上上次為什麼要改。",
+  "guide": "重點在第 3、4、7 節。第 4 節說明為何要調查員自己找農家借宿、男性調查員更須隻身前往，是很好的田野方法課；系上人事可以略讀。",
+  "caveat": "錄音訪談整理的個人回憶，教學成效沒有對照資料，也帶有明確的教育與政治立場。",
+  "question": "你放棄的那門學科，起惑點在哪一章？",
+  "objection": "能靠回溯起惑點學會微積分的，是自願重返校園又願意花時間的成人；把這個經驗推到所有中學生，忽略了動機、時間與個別差異。",
+  "field": "研究與學習",
+  "daily": true,
+  "id": "pick-06b7c491fd05",
+  "total": 19.5,
+  "content_notes": [
+   "結尾提及林家血案、陳文成命案與作者罹癌經過"
+  ],
+  "reviewed_on": "2027-01-01"
+ },
+ {
   "title": "Zona liberada. La suspensión de la ley como patrón de comportamiento estatal",
   "url": "https://www.nuso.org/articulo/zona-liberada/",
   "authors": [
@@ -1068,6 +1509,33 @@
   "id": "pick-28339f6f9d42",
   "total": 19.5,
   "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "為甚麼現代科學出現於西方？",
+  "url": "https://www.cuhk.edu.hk/ics/21c/media/articles/c044-199711016.pdf",
+  "authors": [
+   "陳方正"
+  ],
+  "source_name": "二十一世紀雙月刊",
+  "source_url": "https://www.cuhk.edu.hk/ics/21c/",
+  "language": "zh-Hant",
+  "published": "1997-12",
+  "words": 12500,
+  "read_scope": "全文",
+  "topic": "科學史",
+  "why_read": "一般問中國為何在近代落後，陳方正認為問錯了時點：關鍵的分岔是古希臘把「怎麼算」變成「為什麼」，比十七世紀早了兩千年。他另提一個猜想：科學中心不斷搬家，正因為適合它的環境稀少又不穩定。",
+  "guide": "用文中的傳承圖往回追：牛頓、哥白尼、托勒密，各自接下了什麼。第四節才是論點核心，前面的史實可以讀快一點。",
+  "caveat": "一開始就把科學界定為數學、天文與力學，這個選擇直接影響結論；作者也說明全文只是輪廓，搬遷說僅是猜想。寫於 1997 年，對中國早期數學的判斷已部分過時，例如張家山漢簡《算數書》的內容是後來才完整公布的。",
+  "question": "你一直在問的「為什麼失敗」，真正的分岔會不會發生得更早？",
+  "objection": "說中國數學始終停在「運算型」，卻沒有處理劉徽為《九章算術》所作的推理與證明；若把這類註釋傳統算進來，「沒有第一次突變」就不那麼清楚。",
+  "field": "科學與自然",
+  "daily": true,
+  "id": "pick-3a5ba917c948",
+  "total": 19.5,
+  "content_notes": [
+   "文中地軸旋進週期寫作 2,600 年，應為約 26,000 年"
+  ],
   "reviewed_on": "2027-01-01"
  },
  {
@@ -1141,6 +1609,113 @@
   "field": "文學與語言",
   "daily": true,
   "id": "pick-6b50a8893593",
+  "total": 19.5,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "平成31年度東京大学学部入学式 祝辞",
+  "url": "https://www.u-tokyo.ac.jp/ja/about/president/b_message31_03.html",
+  "authors": [
+   "上野千鶴子"
+  ],
+  "source_name": "東京大學",
+  "source_url": "https://www.u-tokyo.ac.jp/",
+  "language": "ja",
+  "published": "2019-04-12",
+  "words": 4500,
+  "read_scope": "全文",
+  "topic": "努力與環境",
+  "why_read": "她在祝賀新生時告訴他們：相信努力會有回報，這個信念本身就是環境給的。於是問題從「你夠不夠努力」變成「誰先被奪走了想努力的心」。",
+  "guide": "前半用錄取率推理性別差距，可以練習檢查每一步。後半談女性主義追求的不是弱者變強者，而是弱者能以原樣受尊重。",
+  "caveat": "她由女生避免重考、報考較保守，以及東大女生比例長期不到兩成，推論應考的女生比男生更優秀，這一步有爭議；頁面註明 4 月 16 日曾修正部分與事實不符的表述。",
+  "question": "是誰或什麼，讓你曾經相信努力有用？",
+  "objection": "若連努力的意願都歸給環境，個人責任與功勞的界線就很難劃；致詞接著又要求學生自己選擇怎樣使用能力，兩者的張力沒有處理。",
+  "field": "社會與制度",
+  "daily": true,
+  "id": "pick-8c29cadc5207",
+  "total": 19.5,
+  "content_notes": [
+   "提及東大學生集體性侵案件"
+  ],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "閒談歷史教科書",
+  "url": "https://zh.wikisource.org/wiki/閒談歷史教科書",
+  "authors": [
+   "傅斯年"
+  ],
+  "source_name": "維基文庫",
+  "source_url": "https://zh.wikisource.org/",
+  "language": "zh-Hant",
+  "published": "1935-10-01",
+  "words": 6200,
+  "read_scope": "全文",
+  "topic": "歷史教育",
+  "why_read": "物理課本可以用定律統攝事實，歷史卻沒有兩件相同的事，所以編史的核心不是歸納而是選擇。傅斯年由此推出一條反直覺的原則：事件減到最少，每一件講到最充分。",
+  "guide": "前四節是論證主線。讀到第八節時慢下來：他要用歷史培養民族意識，又堅持不能騙學生，看這兩個要求怎樣拉扯。",
+  "caveat": "寫於 1935 年的民族危機中，對周邊民族的用語與定位帶有明顯的中心觀；作者也承認是趕稿而成，要說的還沒寫完一半。",
+  "question": "如果你的專業只能教五件事，你會留下哪五件？",
+  "objection": "既然編史就是選擇，由誰、依什麼目的選便是關鍵；他以培養民族意識為標準，正好打開他自己反對的以「我」替代史實的門。",
+  "field": "歷史與文化",
+  "daily": true,
+  "id": "pick-a155d45841ed",
+  "total": 19.5,
+  "content_notes": [
+   "含「倭奴」「胡虜」等貶稱，並以屠殺胡人的史事作為民族意識的例子"
+  ],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "Helicobacter Connections",
+  "url": "https://www.nobelprize.org/uploads/2018/06/marshall-lecture.pdf",
+  "authors": [
+   "Barry J. Marshall"
+  ],
+  "source_name": "The Nobel Prize",
+  "source_url": "https://www.nobelprize.org/",
+  "language": "en",
+  "published": "2005-12-08",
+  "words": 11900,
+  "read_scope": "諾貝爾演講全文",
+  "topic": "醫學的盲點",
+  "why_read": "胃潰瘍的細菌遲遲養不出來,原因是培養皿照慣例兩天就丟;一次復活節長假讓它多留了幾天,菌落才被看見。",
+  "guide": "不必急著讀喝下細菌的著名情節,先看前段的舊文獻:前人早就多次見過這些菌,卻多半當成無害的共生菌,或說成死後的污染。後段的雙盲試驗設計,則示範如何說服一群認定潰瘍來自壓力的同行。",
+  "caveat": "這是勝利者的自述,對反對者的理由交代較少;細節與病例偏多,節奏不均。他喝下細菌後得到的是胃炎而不是潰瘍,而且很快自行痊癒;多數帶菌者也不會得潰瘍,因果比故事複雜。",
+  "question": "你的標準流程裡,有沒有一個「兩天就丟」的規定,正在替你丟掉答案?",
+  "objection": "我們記得他,是因為他對了;同樣堅信、同樣繞過倫理審查而最後錯了的人不會得獎,因此這個故事不能證明固執是好的研究方法。",
+  "field": "科學與自然",
+  "daily": true,
+  "id": "pick-a8ec8aaaac9d",
+  "total": 19.5,
+  "content_notes": [
+   "含自體感染實驗、嘔吐與手術病例的描述;作者未經倫理審查,切勿仿效。"
+  ],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "专访项飙（上）｜“流动”的革命：跨国移民网络的基础设施",
+  "url": "https://www.thepaper.cn/newsDetail_forward_6861844",
+  "authors": [
+   "項飆（受訪）",
+   "無蘅（採訪）"
+  ],
+  "source_name": "澎湃新聞・思想市場",
+  "source_url": "https://www.thepaper.cn/",
+  "language": "zh-Hans",
+  "published": "2020-04-09",
+  "words": 7800,
+  "read_scope": "上篇全文，未讀下篇",
+  "topic": "人口流動",
+  "why_read": "手續越合法、管制越嚴，仲介反而越多、越貴。項飆用東北勞工出國的層層鏈條說明，許多人不是自由流動，而是「被流動」，連家人與同鄉都成了管理工具。",
+  "guide": "先把勞工、村裡的介紹人、窗口公司與政府各自承擔的風險畫成一張圖。後段把同一套分析用在留學仲介上，最能看出概念的延伸力。",
+  "caveat": "簡體中文訪談，證據多為田野概述，細節要看他的專書；談的是疫情前的情況，且這裡只評上篇。",
+  "question": "你以為是自己選的路，有哪些部分是仲介、表格與排名替你鋪好的？",
+  "objection": "仲介多也可能只是因為跨國資訊與信任成本本來就高；沒有比較管制寬嚴不同的地區，就難以斷定是管制催生了仲介。",
+  "field": "社會與制度",
+  "daily": true,
+  "id": "pick-f9cdcb5d0ff6",
   "total": 19.5,
   "content_notes": [],
   "reviewed_on": "2027-01-01"
