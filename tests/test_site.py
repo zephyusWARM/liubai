@@ -57,5 +57,6 @@ class Feeds(unittest.TestCase):
         self.assertEqual(update_recent.site_of("https://a.org/blog/index.xml"), "https://a.org/blog/")
         self.assertEqual(update_recent.site_of("https://medium.com/feed/@x"), "https://medium.com/@x")
         self.assertIsNone(update_recent.site_of("https://feeds.feedburner.com/x"))
+        self.assertIsNone(update_recent.site_of("https://a.org/someone@example.com/feed"))
 
 if __name__ == "__main__": unittest.main()

@@ -12,6 +12,7 @@ def site_of(feed):
     """由訂閱網址推回網站首頁：去掉最後的訂閱檔名，保留部落格所在目錄。"""
     p = urllib.parse.urlsplit(feed.strip())
     if p.scheme not in ("http", "https") or p.netloc in FEED_HOSTS: return None
+    if re.search(r"[^/@]+@[^/]+\.[a-z]+", p.netloc + p.path, re.I): return None  # 網址裡含電子郵件，不公開
     if p.netloc == "medium.com": return "https://medium.com" + p.path.replace("/feed/", "/", 1)
     parts = [x for x in p.path.split("/") if x]
     while parts and re.search(r"(rss|atom|feed|index|\.xml|\.rdf|\.json|\.php|^posts?$|^default$)", parts[-1], re.I): parts.pop()
