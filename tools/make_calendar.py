@@ -17,7 +17,7 @@ def schedule(pool, first, kept=()):
                 if back <= 4 and p["topic"] == prev["topic"]: c += 60/back
             if [x["language"] for x in out[-2:]].count(p["language"]) == 2: c += 12
             if p["language"][:2] not in ("en", "zh"): c += 45  # 中英文優先，其他語言往後排
-            if p["new"] and out and out[-1]["new"]: c += 25
+            if p["new"] and out and out[-1]["new"]: c += 35
             if p["long"] and day.weekday() < 5: c += 40
             return c, p["id"]
         best = min(left, key=cost); left.remove(best); out.append(best)
@@ -29,7 +29,7 @@ def pool():
     held, rows = [], []
     for p in read("data/picks.json"):
         if not p["daily"]: continue
-        rows.append(dict(id=p["id"], authors=p["authors"], topic=p["field"], language=p["language"], new=True, rank=60-2*(p["total"]-19), long=p["words"] > (14000 if p["language"][:2] in ("zh","ja","ko") else 8000)))
+        rows.append(dict(id=p["id"], authors=p["authors"], topic=p["field"], language=p["language"], new=True, rank=40-4*(p["total"]-19), long=p["words"] > (14000 if p["language"][:2] in ("zh","ja","ko") else 8000)))
     for e in up["collection"]["entries"]:
         t = tiers.get(e["id"])
         if not t: continue
