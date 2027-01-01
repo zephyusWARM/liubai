@@ -1,0 +1,1289 @@
+[
+ {
+  "id": "1b291da0e847",
+  "origin": "user_list",
+  "name": "Gautam Kamath / Kamathematics",
+  "url": "https://blog.gautamkamath.com/",
+  "group": "研究與學術",
+  "topics": "學術體制 / 理論計算機 / 研究品味",
+  "language": "en",
+  "why": "這份清單的起點。從審稿、會議與指導學生的第一線經驗，直接談學術激勵哪裡壞掉。",
+  "caveat": "以北美理論與機器學習圈為主要視角，制度細節未必適用其他領域。",
+  "articles": [
+   [
+    "I don't want to read something you didn't care to write",
+    "https://blog.gautamkamath.com/2026/12/22/i-dont-want-to-read-something-you-didnt-care-to-write/"
+   ]
+  ],
+  "feed": "https://blog.gautamkamath.com/feed.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "c675b01fbb03",
+  "origin": "user_list",
+  "name": "Ben Recht / arg min",
+  "url": "https://www.argmin.net/",
+  "group": "研究與學術",
+  "topics": "機器學習理論 / 統計思維 / 學術體制",
+  "language": "en",
+  "why": "以最佳化與控制的背景追問機器學習的證據習慣，常把整門研討課的思路公開寫出來。",
+  "caveat": "立場鮮明、刻意挑釁；反方論證需要自己補。",
+  "articles": [],
+  "feed": "https://www.argmin.net/feed",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "2b3636f88839",
+  "origin": "user_list",
+  "name": "Arvind Narayanan & Sayash Kapoor / AI as Normal Technology",
+  "url": "https://www.normaltech.ai/",
+  "group": "AI 與機器學習",
+  "topics": "AI 能力邊界 / 評測 / 社會影響",
+  "language": "en",
+  "why": "原名 AI Snake Oil。把「模型能做什麼」與「社會會怎麼用」分開談，擅長拆評測與宣稱之間的落差。",
+  "caveat": "作者主張 AI 是普通技術，這本身是有爭議的框架，宜與較激進的預測對讀。",
+  "articles": [
+   [
+    "AI as Normal Technology",
+    "https://knightcolumbia.org/content/ai-as-normal-technology"
+   ]
+  ],
+  "feed": "https://www.normaltech.ai/feed",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "415bb7a5047b",
+  "origin": "user_list",
+  "name": "Andrew Gelman 等 / Statistical Modeling",
+  "url": "https://statmodeling.stat.columbia.edu/",
+  "group": "研究與學術",
+  "topics": "統計方法 / 複製危機 / 研究誠信",
+  "language": "en",
+  "why": "二十年不間斷的統計公開課：拿真實論文示範錯誤怎麼發生，也公開自己的修正。",
+  "caveat": "篇數極多、許多是短評；從方法論長文或搜尋主題進入較好。",
+  "articles": [
+   [
+    "The garden of forking paths",
+    "http://www.stat.columbia.edu/~gelman/research/unpublished/p_hacking.pdf"
+   ]
+  ],
+  "feed": null,
+  "checked_by": "browser",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "587067076fec",
+  "origin": "user_list",
+  "name": "Adam Mastroianni / Experimental History",
+  "url": "https://www.experimental-history.com/",
+  "group": "研究與學術",
+  "topics": "同儕審查 / 科學制度 / 心理學",
+  "language": "en",
+  "why": "用幽默把科學制度的預設拆開，再親自示範另一種發表方式。",
+  "caveat": "論證常以強烈的比喻推進；關於同儕審查的因果主張仍有爭議。",
+  "articles": [
+   [
+    "The rise and fall of peer review",
+    "https://www.experimental-history.com/p/the-rise-and-fall-of-peer-review"
+   ]
+  ],
+  "feed": "https://www.experimental-history.com/feed",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "be44dcc07971",
+  "origin": "user_list",
+  "name": "Boaz Barak 等 / Windows on Theory",
+  "url": "https://windowsontheory.org/",
+  "group": "研究與學術",
+  "topics": "計算理論 / 深度學習基礎 / AI 安全",
+  "language": "en",
+  "why": "理論學者合寫，願意把尚未成形的想法放上來，適合看研究者如何思考而非只看結論。",
+  "caveat": "多位作者、深度不一；部分文章需要理論計算機背景。",
+  "articles": [],
+  "feed": null,
+  "checked_by": "browser",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "544356fe8730",
+  "origin": "user_list",
+  "name": "John Regehr / Embedded in Academia",
+  "url": "https://blog.regehr.org/",
+  "group": "研究與學術",
+  "topics": "編譯器 / 系統研究 / 學術職涯",
+  "language": "en",
+  "why": "未定義行為與編譯器測試的經典長文，加上極務實的研究與寫作建議。",
+  "caveat": "近年更新較少；職涯建議以美國電腦科學系所為背景。",
+  "articles": [
+   [
+    "A Guide to Undefined Behavior in C and C++",
+    "https://blog.regehr.org/archives/213"
+   ]
+  ],
+  "feed": "https://blog.regehr.org/feed",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "c9bdb7f35269",
+  "origin": "user_list",
+  "name": "Jason Wei",
+  "url": "https://www.jasonwei.net/",
+  "group": "AI 與機器學習",
+  "topics": "大型語言模型 / 研究直覺 / 職涯",
+  "language": "en",
+  "why": "用很短的篇幅交代研究直覺，以及他怎麼挑題目。",
+  "caveat": "湧現能力的說法後來受到度量選擇的質疑，建議與書庫中〈mirage〉一文對讀。",
+  "articles": [
+   [
+    "emergen",
+    "https://www.jasonwei.net/blog/emergence"
+   ]
+  ],
+  "feed": "https://www.jasonwei.net/blog/rss.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "09aabbaf6b01",
+  "origin": "discovered",
+  "name": "Matt Might",
+  "url": "https://matt.might.net/articles/",
+  "group": "研究與學術",
+  "topics": "博士生涯 / 程式語言 / 生產力",
+  "language": "en",
+  "why": "〈圖解博士〉用幾個圓說清楚博士研究在人類知識裡的位置。",
+  "caveat": "網站是長年累積的文章庫，新文不多；時間管理建議反映個人處境。",
+  "articles": [
+   [
+    "The illustrated guide to a Ph.D.",
+    "https://matt.might.net/articles/phd-school-in-pictures/"
+   ]
+  ],
+  "feed": null,
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "4e33fdbcc863",
+  "origin": "discovered",
+  "name": "Philip Guo",
+  "url": "https://pg.ucsd.edu/",
+  "group": "研究與學術",
+  "topics": "博士歷程 / 研究寫作 / 教學",
+  "language": "en",
+  "why": "寫過《The Ph.D. Grind》，公開自己六年博士的挫折、換題與轉機；現以學習程式設計的研究為主。",
+  "caveat": "回憶錄是單一個案，原連結目前失效，可自行搜尋作者版本；此處只連到現任教職首頁。",
+  "articles": [],
+  "feed": null,
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "3e3427f7d98f",
+  "origin": "discovered",
+  "name": "John Schulman",
+  "url": "http://joschu.net/",
+  "group": "AI 與機器學習",
+  "topics": "強化學習 / 研究方法",
+  "language": "en",
+  "why": "從如何選題到如何記筆記，把研究習慣拆成可以照做的步驟。",
+  "caveat": "作者來自資源充足的實驗室，題目選擇策略未必能直接移植。",
+  "articles": [
+   [
+    "An Opinionated Guide to ML Research",
+    "http://joschu.net/blog/opinionated-guide-ml-research.html"
+   ]
+  ],
+  "feed": "http://joschu.net/blog/feed.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "2a5d7df3fb9a",
+  "origin": "discovered",
+  "name": "Tim Dettmers",
+  "url": "https://timdettmers.com/",
+  "group": "AI 與機器學習",
+  "topics": "硬體選擇 / 量化 / 研究所",
+  "language": "en",
+  "why": "把 GPU 選購與量化講到機制層次，也寫過選研究所的長篇思考框架。",
+  "caveat": "硬體價格與型號過時很快，保留推理方式、重查數字。",
+  "articles": [
+   [
+    "Which GPU",
+    "https://timdettmers.com/2023/01/30/which-gpu-for-deep-learning/"
+   ]
+  ],
+  "feed": "https://timdettmers.com/feed/",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "0f31e2e1fb4a",
+  "origin": "discovered",
+  "name": "Ferenc Huszár / inFERENCe",
+  "url": "https://www.inference.vc/",
+  "group": "AI 與機器學習",
+  "topics": "機率模型 / 因果推論 / 直覺",
+  "language": "en",
+  "why": "擅長替熱門方法找出更乾淨的數學視角，因果系列特別適合入門者重讀。",
+  "caveat": "更新不規律；部分文章是當時的工作筆記。",
+  "articles": [],
+  "feed": "https://www.inference.vc/rss/",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "e16900f34b08",
+  "origin": "discovered",
+  "name": "Sander Dieleman",
+  "url": "https://sander.ai/",
+  "group": "AI 與機器學習",
+  "topics": "生成模型 / 擴散 / 音訊",
+  "language": "en",
+  "why": "把擴散模型的直覺寫得既準確又好讀，一篇可以抵許多教學。",
+  "caveat": "預設讀者已有深度學習基礎。",
+  "articles": [
+   [
+    "Guidance: a cheat code for diffusion models",
+    "https://sander.ai/2022/05/26/guidance.html"
+   ]
+  ],
+  "feed": "https://sander.ai/feed.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "e25827ddd506",
+  "origin": "discovered",
+  "name": "Gwern Branwen",
+  "url": "https://gwern.net/",
+  "group": "AI 與機器學習",
+  "topics": "自我實驗 / 統計 / AI 規模化",
+  "language": "en",
+  "why": "每篇長文都持續修訂並標示信心程度，是個人研究網站的極致形態。",
+  "caveat": "篇幅極長、觀點強烈；自我實驗的結論不能外推。",
+  "articles": [
+   [
+    "The Scaling Hypothesis",
+    "https://gwern.net/scaling-hypothesis"
+   ]
+  ],
+  "feed": "https://gwern.substack.com/feed",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "22f213de186e",
+  "origin": "discovered",
+  "name": "Nathan Lambert / Interconnects",
+  "url": "https://www.interconnects.ai/",
+  "group": "AI 與機器學習",
+  "topics": "後訓練 / 開放模型 / 產業觀察",
+  "language": "en",
+  "why": "由實際訓練模型的人談開放模型與後訓練，能補上論文沒寫的脈絡。",
+  "caveat": "部分內容需付費；作者支持開放模型，有明確立場。",
+  "articles": [],
+  "feed": "https://www.interconnects.ai/feed",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "f775584ed7a3",
+  "origin": "discovered",
+  "name": "Neel Nanda",
+  "url": "https://www.neelnanda.io/",
+  "group": "AI 與機器學習",
+  "topics": "可解釋性 / 學習方法",
+  "language": "en",
+  "why": "把機制可解釋性整理成可以動手的路線，也寫過不少自我學習的反思。",
+  "caveat": "領域變化快，較舊的入門清單要對照日期。",
+  "articles": [],
+  "feed": "https://www.neelnanda.io/blog/rss.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "4a3625a5f471",
+  "origin": "discovered",
+  "name": "Distill",
+  "url": "https://distill.pub/",
+  "group": "AI 與機器學習",
+  "topics": "互動解釋 / 研究溝通",
+  "language": "en",
+  "why": "證明解釋本身就是研究貢獻。〈Research Debt〉點出沒人整理知識的代價。",
+  "caveat": "2021 年起停刊，屬典藏。",
+  "articles": [
+   [
+    "Research Debt",
+    "https://distill.pub/2017/research-debt/"
+   ]
+  ],
+  "feed": "https://distill.pub/rss.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "96a90e00c0ab",
+  "origin": "discovered",
+  "name": "Richard Sutton",
+  "url": "http://www.incompleteideas.net/",
+  "group": "AI 與機器學習",
+  "topics": "強化學習 / 研究哲學",
+  "language": "en",
+  "why": "〈苦澀的教訓〉只有一頁，卻是理解近十年 AI 路線之爭的必讀。",
+  "caveat": "論點以歷史歸納為主，反例與適用範圍值得自己列。",
+  "articles": [
+   [
+    "The Bitter Lesson",
+    "http://www.incompleteideas.net/IncIdeas/BitterLesson.html"
+   ]
+  ],
+  "feed": null,
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "441bb9c94d89",
+  "origin": "discovered",
+  "name": "Cosma Shalizi",
+  "url": "http://bactra.org/weblog/",
+  "group": "研究與學術",
+  "topics": "統計 / 複雜系統 / 書評",
+  "language": "en",
+  "why": "博學且不留情面，〈g, a Statistical Myth〉示範怎麼用模擬檢驗一個流行概念。",
+  "caveat": "行文跳躍、預設統計基礎；智力研究的結論仍有不同意見。",
+  "articles": [
+   [
+    "g, a Statistical Myth",
+    "http://bactra.org/weblog/523.html"
+   ]
+  ],
+  "feed": null,
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "b9056831cb9d",
+  "origin": "discovered",
+  "name": "Damien Desfontaines / Ted is writing things",
+  "url": "https://desfontain.es/blog/",
+  "group": "工程與系統",
+  "topics": "差分隱私 / 資料匿名化",
+  "language": "en",
+  "why": "目前最友善的差分隱私系列文，先講清楚直覺，再談數學與實務部署。",
+  "caveat": "作者從事差分隱私產業工作，對該技術的前景較正面。",
+  "articles": [
+   [
+    "Why differential privacy is awesome",
+    "https://desfontain.es/blog/differential-privacy-awesomeness.html"
+   ]
+  ],
+  "feed": "https://desfontain.es/blog/rss.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "4d36e8597850",
+  "origin": "discovered",
+  "name": "DifferentialPrivacy.org",
+  "url": "https://differentialprivacy.org/",
+  "group": "研究與學術",
+  "topics": "差分隱私 / 理論",
+  "language": "en",
+  "why": "由研究社群自己寫的觀念澄清與新結果導讀，能避開許多常見誤解。",
+  "caveat": "面向研究者，數學密度高。",
+  "articles": [],
+  "feed": "https://differentialprivacy.org/feed.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "c089e8d2866f",
+  "origin": "discovered",
+  "name": "Off the Convex Path",
+  "url": "https://www.offconvex.org/",
+  "group": "研究與學術",
+  "topics": "深度學習理論 / 最佳化",
+  "language": "en",
+  "why": "把深度學習理論論文重新寫成研究者之間的對話。",
+  "caveat": "更新較少，許多文章反映當時的認識。",
+  "articles": [],
+  "feed": "https://www.offconvex.org/feed.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "d669fea812ce",
+  "origin": "discovered",
+  "name": "Lance Fortnow & Bill Gasarch / Computational Complexity",
+  "url": "https://blog.computationalcomplexity.org/",
+  "group": "研究與學術",
+  "topics": "計算複雜度 / 學術文化",
+  "language": "en",
+  "why": "2002 年起持續書寫，是理論計算機社群的集體記憶。",
+  "caveat": "不少內容是圈內話題。",
+  "articles": [],
+  "feed": "https://blog.computationalcomplexity.org/feeds/posts/default",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "c4ef36f001bf",
+  "origin": "discovered",
+  "name": "Gödel's Lost Letter and P=NP",
+  "url": "https://rjlipton.com/",
+  "group": "研究與學術",
+  "topics": "計算理論 / 數學史",
+  "language": "en",
+  "why": "每篇從一位人物切入一個未解問題，示範如何不帶包袱地想難題。",
+  "caveat": "推測性想法很多，不等於已證結果。",
+  "articles": [],
+  "feed": null,
+  "checked_by": "browser",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "a15d69058db7",
+  "origin": "discovered",
+  "name": "Timothy Gowers",
+  "url": "https://gowers.wordpress.com/",
+  "group": "研究與學術",
+  "topics": "數學思考 / 協作研究 / 出版",
+  "language": "en",
+  "why": "公開合作解題的 Polymath 計畫由這裡開始，也記錄了期刊抵制運動的起點。",
+  "caveat": "新文不多；數學文章難度落差大。",
+  "articles": [
+   [
+    "Is massively collaborative mathematics possible?",
+    "https://gowers.wordpress.com/2009/01/27/is-massively-collaborative-mathematics-possible/"
+   ]
+  ],
+  "feed": null,
+  "checked_by": "browser",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "7e1cd4f53073",
+  "origin": "discovered",
+  "name": "Evan Chen",
+  "url": "https://blog.evanchen.cc/",
+  "group": "研究與學術",
+  "topics": "數學教育 / 解題 / 寫作",
+  "language": "en",
+  "why": "從競賽教練的角度談「真正懂了」是什麼意思，對教學與自學都有用。",
+  "caveat": "背景是高強度的奧林匹亞訓練。",
+  "articles": [],
+  "feed": "https://blog.evanchen.cc/feeds/all.atom.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "63f74532e1fe",
+  "origin": "discovered",
+  "name": "Lior Pachter / Bits of DNA",
+  "url": "https://liorpachter.wordpress.com/",
+  "group": "研究與學術",
+  "topics": "計算生物 / 研究批評",
+  "language": "en",
+  "why": "會把一篇論文的方法與數據從頭拆到尾，示範深度審查長什麼樣子。",
+  "caveat": "語氣尖銳，涉及具體人物的爭議應同時查看對方回應。",
+  "articles": [],
+  "feed": null,
+  "checked_by": "browser",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "9e2f54b6f29a",
+  "origin": "discovered",
+  "name": "Dynamic Ecology",
+  "url": "https://dynamicecology.wordpress.com/",
+  "group": "研究與學術",
+  "topics": "生態學 / 研究生涯 / 科學哲學",
+  "language": "en",
+  "why": "三位生態學者把統計習慣、審稿與職涯選擇攤開來辯。",
+  "caveat": "以北美生態學界為主；更新頻率已下降。",
+  "articles": [],
+  "feed": null,
+  "checked_by": "browser",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "10f17609971d",
+  "origin": "discovered",
+  "name": "Peter Norvig",
+  "url": "https://norvig.com/",
+  "group": "工程與系統",
+  "topics": "程式設計 / 學習 / AI",
+  "language": "en",
+  "why": "〈花十年學程式〉反駁速成神話；拼字檢查器一文則示範短程式的美。",
+  "caveat": "網站以典藏文章為主。",
+  "articles": [
+   [
+    "Teach Yourself Programming in Ten Years",
+    "https://norvig.com/21-days.html"
+   ],
+   [
+    "How to Write a Spelling Corrector",
+    "https://norvig.com/spell-correct.html"
+   ]
+  ],
+  "feed": null,
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "ce2718bfd6f6",
+  "origin": "discovered",
+  "name": "Joel Spolsky / Joel on Software",
+  "url": "https://www.joelonsoftware.com/",
+  "group": "工程與系統",
+  "topics": "軟體管理 / 產品 / 創業",
+  "language": "en",
+  "why": "把軟體公司的取捨說成故事，〈絕不重寫〉至今仍是最常被引用的一課。",
+  "caveat": "多寫於 2000 年代，工具細節已過時；重寫並非永遠錯。",
+  "articles": [
+   [
+    "Things You Should Never Do, Part I",
+    "https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/"
+   ]
+  ],
+  "feed": null,
+  "checked_by": "browser",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "02546584861a",
+  "origin": "discovered",
+  "name": "Brendan Gregg",
+  "url": "https://www.brendangregg.com/",
+  "group": "工程與系統",
+  "topics": "效能分析 / 系統觀測",
+  "language": "en",
+  "why": "火焰圖的作者，把效能問題變成一套可遵循的檢查方法。",
+  "caveat": "以 Linux 大型系統為主要場景。",
+  "articles": [
+   [
+    "The USE Method",
+    "https://www.brendangregg.com/usemethod.html"
+   ]
+  ],
+  "feed": "https://www.brendangregg.com/blog/rss.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "a657d30070ea",
+  "origin": "discovered",
+  "name": "Murat Demirbas / Metadata",
+  "url": "https://muratbuffalo.blogspot.com/",
+  "group": "工程與系統",
+  "topics": "分散式系統 / 論文閱讀 / 研究建議",
+  "language": "en",
+  "why": "大量論文閱讀筆記，會直接說出哪裡不信服，也寫如何讀論文。",
+  "caveat": "筆記反映個人閱讀，引用前應回到原論文。",
+  "articles": [],
+  "feed": "https://muratbuffalo.blogspot.com/feeds/posts/default",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "f870d8b3af65",
+  "origin": "discovered",
+  "name": "Fabien Sanglard",
+  "url": "https://fabiensanglard.net/",
+  "group": "工程與系統",
+  "topics": "遊戲引擎 / 程式碼考古",
+  "language": "en",
+  "why": "把經典遊戲的原始碼讀成故事，是學習閱讀大型程式的範本。",
+  "caveat": "主題偏遊戲與早期硬體。",
+  "articles": [],
+  "feed": "https://fabiensanglard.net/rss.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "640fa990e2a8",
+  "origin": "discovered",
+  "name": "Bartosz Ciechanowski",
+  "url": "https://ciechanow.ski/",
+  "group": "思考與寫作",
+  "topics": "互動解釋 / 工程 / 物理",
+  "language": "en",
+  "why": "每篇都是手工互動教材，滑鼠一拉就懂機械錶或 GPS 的原理。",
+  "caveat": "一年只有一兩篇；手機上閱讀較吃力。",
+  "articles": [
+   [
+    "Mechanical Watch",
+    "https://ciechanow.ski/mechanical-watch/"
+   ],
+   [
+    "GPS",
+    "https://ciechanow.ski/gps/"
+   ]
+  ],
+  "feed": "https://ciechanow.ski/atom.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "38d47e5451f0",
+  "origin": "discovered",
+  "name": "Jamie Brandon / Scattered Thoughts",
+  "url": "https://www.scattered-thoughts.net/",
+  "group": "工程與系統",
+  "topics": "資料庫 / 程式語言 / 工作反思",
+  "language": "en",
+  "why": "〈十年寫程式的反思〉誠實檢討速度、專注與技術選擇。",
+  "caveat": "個人經驗為主，結論不宜當成規則。",
+  "articles": [
+   [
+    "Reflections on a decade of coding",
+    "https://www.scattered-thoughts.net/writing/reflections-on-a-decade-of-coding/"
+   ]
+  ],
+  "feed": "https://www.scattered-thoughts.net/atom.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "701f0caf5268",
+  "origin": "discovered",
+  "name": "Raph Levien",
+  "url": "https://raphlinus.github.io/",
+  "group": "工程與系統",
+  "topics": "圖形 / 字型 / Rust",
+  "language": "en",
+  "why": "把 2D 圖形、字型與 UI 架構的研究過程公開寫下來。",
+  "caveat": "技術門檻高。",
+  "articles": [],
+  "feed": "https://raphlinus.github.io/feed.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "92fda8c9ed77",
+  "origin": "discovered",
+  "name": "antirez / Salvatore Sanfilippo",
+  "url": "https://antirez.com/",
+  "group": "工程與系統",
+  "topics": "系統設計 / 程式美學 / AI 輔助",
+  "language": "en",
+  "why": "Redis 作者談簡潔與手藝，也坦率記錄自己使用 AI 寫程式的轉變。",
+  "caveat": "觀點隨時間改變，請留意日期。",
+  "articles": [],
+  "feed": "https://antirez.com/rss",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "98d54904d93f",
+  "origin": "discovered",
+  "name": "Nelson Elhage",
+  "url": "https://blog.nelhage.com/",
+  "group": "工程與系統",
+  "topics": "除錯 / 系統理解",
+  "language": "en",
+  "why": "〈電腦是可以被理解的〉說出一種好奇心的倫理，也承認它的代價。",
+  "caveat": "更新不頻繁。",
+  "articles": [
+   [
+    "Computers can be understood",
+    "https://blog.nelhage.com/post/computers-can-be-understood/"
+   ]
+  ],
+  "feed": "https://blog.nelhage.com/atom.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "6191bda752d5",
+  "origin": "discovered",
+  "name": "James Hague / Programming in the 21st Century",
+  "url": "https://prog21.dadgum.com/",
+  "group": "工程與系統",
+  "topics": "程式哲學 / 簡潔",
+  "language": "en",
+  "why": "短而銳利，總在提醒工程師別忘了作品本身。",
+  "caveat": "已停止更新，屬典藏。",
+  "articles": [],
+  "feed": "https://prog21.dadgum.com/atom.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "0f56a7e6b6f0",
+  "origin": "discovered",
+  "name": "Alex Kladov / matklad",
+  "url": "https://matklad.github.io/",
+  "group": "工程與系統",
+  "topics": "軟體架構 / 測試 / Rust",
+  "language": "en",
+  "why": "rust-analyzer 作者，能把架構直覺寫成一頁可用的原則。",
+  "caveat": "以系統程式設計為主。",
+  "articles": [
+   [
+    "ARCHITECTURE.md",
+    "https://matklad.github.io/2021/02/06/ARCHITECTURE.md.html"
+   ]
+  ],
+  "feed": "https://matklad.github.io/feed.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "5e2ca8fb62a2",
+  "origin": "discovered",
+  "name": "Ink & Switch",
+  "url": "https://www.inkandswitch.com/",
+  "group": "工程與系統",
+  "topics": "本地優先 / 思考工具 / 研究實驗室",
+  "language": "en",
+  "why": "獨立研究室把原型與失敗都寫成長文，〈Local-first software〉重新定義資料歸屬。",
+  "caveat": "多為原型研究，不代表已成熟產品。",
+  "articles": [
+   [
+    "Local-first software",
+    "https://www.inkandswitch.com/essay/local-first/"
+   ]
+  ],
+  "feed": "https://www.inkandswitch.com/index.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "4987bea4cfac",
+  "origin": "discovered",
+  "name": "Maggie Appleton",
+  "url": "https://maggieappleton.com/",
+  "group": "思考與寫作",
+  "topics": "數位花園 / 視覺筆記 / 人類學",
+  "language": "en",
+  "why": "以人類學眼光看軟體與 AI，圖文並用，數位花園史一文是這個概念最好的入口。",
+  "caveat": "部分筆記刻意保持未完成。",
+  "articles": [
+   [
+    "A Brief History & Ethos of the Digital Garden",
+    "https://maggieappleton.com/garden-history"
+   ]
+  ],
+  "feed": "https://maggieappleton.com/rss.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "ab17db6b8446",
+  "origin": "discovered",
+  "name": "Robin Sloan",
+  "url": "https://www.robinsloan.com/",
+  "group": "思考與寫作",
+  "topics": "小說 / 小型軟體 / 網路文化",
+  "language": "en",
+  "why": "小說家寫程式，〈家常菜般的 app〉讓人重新想軟體為誰而做。",
+  "caveat": "散文重啟發，不重論證。",
+  "articles": [
+   [
+    "An app can be a home-cooked meal",
+    "https://www.robinsloan.com/notes/home-cooked-app/"
+   ]
+  ],
+  "feed": "https://www.robinsloan.com/feed.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "fdeb0ddce5fb",
+  "origin": "discovered",
+  "name": "Craig Mod",
+  "url": "https://craigmod.com/",
+  "group": "思考與寫作",
+  "topics": "步行 / 書籍設計 / 日本",
+  "language": "en",
+  "why": "長途步行、書的物質性與注意力，寫得安靜而精準。",
+  "caveat": "部分內容供會員閱讀。",
+  "articles": [],
+  "feed": "https://craigmod.com/index.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "ac1c9464dc8a",
+  "origin": "discovered",
+  "name": "Frank Chimero",
+  "url": "https://frankchimero.com/",
+  "group": "思考與寫作",
+  "topics": "設計 / 網頁 / 工作倫理",
+  "language": "en",
+  "why": "從設計師的角度問：我們做的東西為什麼越來越複雜。",
+  "caveat": "更新很少。",
+  "articles": [],
+  "feed": "https://frankchimero.com/feed.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "ee776a0d408b",
+  "origin": "discovered",
+  "name": "Tom MacWright",
+  "url": "https://macwright.com/",
+  "group": "工程與系統",
+  "topics": "地圖 / 前端 / 獨立寫作",
+  "language": "en",
+  "why": "持續多年、不求流量的工程筆記，對前端潮流保持健康的懷疑。",
+  "caveat": "多為個人觀點。",
+  "articles": [],
+  "feed": "https://macwright.com/rss.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "cc1f01155471",
+  "origin": "discovered",
+  "name": "Scott Alexander / Astral Codex Ten",
+  "url": "https://www.astralcodexten.com/",
+  "group": "思考與寫作",
+  "topics": "精神醫學 / 理性 / 社會",
+  "language": "en",
+  "why": "擅長把對立觀點都推到最強；〈Moloch〉談協調失敗，影響深遠。",
+  "caveat": "理性主義社群背景，部分立場具爭議；長文的比喻不能代替證據。",
+  "articles": [
+   [
+    "Meditations On Moloch",
+    "https://slatestarcodex.com/2014/07/30/meditations-on-moloch/"
+   ]
+  ],
+  "feed": "https://www.astralcodexten.com/feed",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "34519ddab0c8",
+  "origin": "discovered",
+  "name": "Tim Urban / Wait But Why",
+  "url": "https://waitbutwhy.com/",
+  "group": "思考與寫作",
+  "topics": "長文解釋 / 拖延 / 人生",
+  "language": "en",
+  "why": "用火柴人把大問題講到底，拖延系列幾乎人人都認得自己。",
+  "caveat": "科普簡化明顯；AI 長文寫於 2015 年。",
+  "articles": [
+   [
+    "Why Procrastinators Procrastinate",
+    "https://waitbutwhy.com/2013/10/why-procrastinators-procrastinate.html"
+   ]
+  ],
+  "feed": "https://waitbutwhy.com/feed",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "33dbb8e9c340",
+  "origin": "discovered",
+  "name": "Henrik Karlsson / Escaping Flatland",
+  "url": "https://www.henrikkarlsson.xyz/",
+  "group": "思考與寫作",
+  "topics": "寫作 / 教育 / 關係",
+  "language": "en",
+  "why": "〈部落格文章是一條很長的搜尋字串〉說明為什麼公開寫作能找到同類。",
+  "caveat": "以個人生活推論，樣本很小。",
+  "articles": [
+   [
+    "A blog post is a very long and complex search query",
+    "https://www.henrikkarlsson.xyz/p/search-query"
+   ]
+  ],
+  "feed": "https://www.henrikkarlsson.xyz/feed",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "c879c7eeaac3",
+  "origin": "discovered",
+  "name": "Nadia Asparouhova",
+  "url": "https://nadia.xyz/",
+  "group": "社會與科學",
+  "topics": "開源 / 公共財 / 網路社群",
+  "language": "en",
+  "why": "從開源維護者的處境研究公共財，長期追問誰在養活數位基礎設施。",
+  "caveat": "觀察集中於科技圈。",
+  "articles": [],
+  "feed": "https://nadia.xyz/feed",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "46f25f359d8e",
+  "origin": "discovered",
+  "name": "Dwarkesh Patel",
+  "url": "https://www.dwarkesh.com/",
+  "group": "AI 與機器學習",
+  "topics": "深度訪談 / AI / 歷史",
+  "language": "en",
+  "why": "準備充分到能追問專家，逐字稿本身就是很好的閱讀材料。",
+  "caveat": "來賓觀點未必經查核；偏重 AI 加速論的議題。",
+  "articles": [],
+  "feed": "https://www.dwarkesh.com/feed",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "c3f011f959ea",
+  "origin": "discovered",
+  "name": "Dan Wang",
+  "url": "https://danwang.co/",
+  "group": "社會與科學",
+  "topics": "中國 / 製造業 / 年度書信",
+  "language": "en",
+  "why": "每年一封長信，從工廠、食物與閱讀談中國與美國的差異。",
+  "caveat": "個人旅居觀察，不是系統性研究。",
+  "articles": [],
+  "feed": "https://danwang.co/feed/",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "fbe24c3d0f0c",
+  "origin": "discovered",
+  "name": "Derek Sivers",
+  "url": "https://sive.rs/",
+  "group": "思考與寫作",
+  "topics": "創業 / 極簡 / 閱讀筆記",
+  "language": "en",
+  "why": "極短的文章，每篇只講一件事；也公開多年讀書筆記。",
+  "caveat": "格言式寫法，省略了許多例外。",
+  "articles": [
+   [
+    "Hell yeah or no",
+    "https://sive.rs/hellyeah"
+   ]
+  ],
+  "feed": "https://sive.rs/feed",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "2303598b0482",
+  "origin": "discovered",
+  "name": "James Somers",
+  "url": "https://jsomers.net/",
+  "group": "思考與寫作",
+  "topics": "寫作 / 程式 / 好奇心",
+  "language": "en",
+  "why": "〈更多人應該寫作〉說的不是表達，而是寫作如何改變你看世界的方式。",
+  "caveat": "作品散見多家媒體，部分需訂閱。",
+  "articles": [
+   [
+    "More people should write",
+    "https://jsomers.net/blog/more-people-should-write"
+   ],
+   [
+    "You're probably using the wrong dictionary",
+    "https://jsomers.net/blog/dictionary"
+   ]
+  ],
+  "feed": "https://jsomers.net/blog/feed",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "7ced691d0f6d",
+  "origin": "discovered",
+  "name": "Nabeel Qureshi",
+  "url": "https://nabeelqu.co/",
+  "group": "思考與寫作",
+  "topics": "理解 / 學習 / 工作",
+  "language": "en",
+  "why": "〈如何理解事物〉把智識誠實講成一種願意慢下來的性格。",
+  "caveat": "文章不多；Palantir 回憶帶有內部人立場。",
+  "articles": [
+   [
+    "How To Understand Things",
+    "https://nabeelqu.co/understanding"
+   ]
+  ],
+  "feed": null,
+  "checked_by": "browser",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "a622fa026da1",
+  "origin": "discovered",
+  "name": "José Luis Ricón / Nintil",
+  "url": "https://nintil.com/",
+  "group": "研究與學術",
+  "topics": "科學政策 / 長壽 / 文獻回顧",
+  "language": "en",
+  "why": "一個人做的系統性文獻回顧，會回頭公開更正。",
+  "caveat": "非同儕審查；長壽主題變化快。",
+  "articles": [],
+  "feed": "https://nintil.com/rss.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "fc7464cb275c",
+  "origin": "discovered",
+  "name": "Patrick Collison",
+  "url": "https://patrickcollison.com/",
+  "group": "社會與科學",
+  "topics": "進步研究 / 速度 / 提問",
+  "language": "en",
+  "why": "〈Fast〉只是一張清單，卻讓人重新質疑什麼叫「不可能那麼快」。",
+  "caveat": "案例經過挑選，存在倖存者偏差。",
+  "articles": [
+   [
+    "Fast",
+    "https://patrickcollison.com/fast"
+   ]
+  ],
+  "feed": null,
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "abacdc47e1a7",
+  "origin": "discovered",
+  "name": "Venkatesh Rao / Ribbonfarm",
+  "url": "https://www.ribbonfarm.com/",
+  "group": "思考與寫作",
+  "topics": "組織 / 隱喻 / 網路思想",
+  "language": "en",
+  "why": "〈Gervais 原理〉用一部情境喜劇解剖辦公室權力，怪而難忘。",
+  "caveat": "網站已封存；理論是隱喻，不是實證。",
+  "articles": [
+   [
+    "The Gervais Principle",
+    "https://www.ribbonfarm.com/2009/10/07/the-gervais-principle-or-the-office-according-to-the-office/"
+   ]
+  ],
+  "feed": null,
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "096e78c7a9bd",
+  "origin": "discovered",
+  "name": "Alexey Guzey",
+  "url": "https://guzey.com/",
+  "group": "研究與學術",
+  "topics": "科學制度 / 事實查核",
+  "language": "en",
+  "why": "曾逐條查核一本暢銷睡眠書，示範外行人也能做嚴謹的讀者。",
+  "caveat": "部分文章語氣強烈，應同時查看被批評者的回應。",
+  "articles": [
+   [
+    "Why We Sleep",
+    "https://guzey.com/books/why-we-sleep/"
+   ]
+  ],
+  "feed": "https://guzey.com/index.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "84feef41a744",
+  "origin": "discovered",
+  "name": "Maria Popova / The Marginalian",
+  "url": "https://www.themarginalian.org/",
+  "group": "思考與寫作",
+  "topics": "文學 / 科學史 / 閱讀",
+  "language": "en",
+  "why": "近二十年的閱讀札記，擅長讓不同時代的作者互相說話。",
+  "caveat": "以摘引為主，值得順著引文回到原書。",
+  "articles": [],
+  "feed": "https://feeds.feedburner.com/brainpickings/rss",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "62d0b6340bba",
+  "origin": "discovered",
+  "name": "Brian Potter / Construction Physics",
+  "url": "https://www.construction-physics.com/",
+  "group": "社會與科學",
+  "topics": "營建 / 製造 / 生產力",
+  "language": "en",
+  "why": "用工程師的耐心查資料，解釋為什麼蓋房子沒有像造車那樣變便宜。",
+  "caveat": "以美國資料為主；部分文章需訂閱。",
+  "articles": [],
+  "feed": "https://www.construction-physics.com/feed",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "d2ecc11c0f42",
+  "origin": "discovered",
+  "name": "Noah Smith / Noahpinion",
+  "url": "https://www.noahpinion.blog/",
+  "group": "社會與科學",
+  "topics": "總體經濟 / 產業政策 / 亞洲",
+  "language": "en",
+  "why": "用淺白文字整理經濟研究，常寫日本與台灣。",
+  "caveat": "評論多於原創研究，政治立場明確；部分付費。",
+  "articles": [],
+  "feed": "https://www.noahpinion.blog/feed",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "25c24d82e0e8",
+  "origin": "discovered",
+  "name": "Dynomight",
+  "url": "https://dynomight.net/",
+  "group": "社會與科學",
+  "topics": "實證 / 日常科學 / 懷疑",
+  "language": "en",
+  "why": "匿名作者拿空氣清淨機、阿斯巴甜等日常問題做嚴謹推理，幽默而謙虛。",
+  "caveat": "匿名且非專科背景；健康議題請查證原始文獻。",
+  "articles": [],
+  "feed": "https://dynomight.net/feed.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "01addc29b1f6",
+  "origin": "discovered",
+  "name": "Robin Hanson / Overcoming Bias",
+  "url": "https://www.overcomingbias.com/",
+  "group": "社會與科學",
+  "topics": "經濟學 / 動機 / 未來",
+  "language": "en",
+  "why": "總在問人們「真正的」動機，是練習檢驗自己反感的好對手。",
+  "caveat": "刻意反直覺，部分言論引起強烈爭議。",
+  "articles": [],
+  "feed": "https://www.overcomingbias.com/feed",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "75e26720732a",
+  "origin": "discovered",
+  "name": "Piotr Woźniak / SuperMemo Guru",
+  "url": "https://supermemo.guru/wiki/SuperMemo_Guru",
+  "group": "思考與寫作",
+  "topics": "間隔重複 / 記憶 / 學習",
+  "language": "en",
+  "why": "間隔重複軟體的創始者，〈二十條規則〉仍是做記憶卡最好的起點。",
+  "caveat": "作者自有軟體；教育與睡眠的延伸主張證據強弱不一。",
+  "articles": [
+   [
+    "Twenty rules of formulating knowledge",
+    "https://www.supermemo.com/en/blog/twenty-rules-of-formulating-knowledge"
+   ]
+  ],
+  "feed": null,
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "c161e22f8fcf",
+  "origin": "discovered",
+  "name": "Justin Skycak",
+  "url": "https://www.justinmath.com/",
+  "group": "思考與寫作",
+  "topics": "學習科學 / 數學教育",
+  "language": "en",
+  "why": "把刻意練習與認知科學翻成可執行的數學學習法。",
+  "caveat": "作者任職於數學學習產品，文章與產品理念一致。",
+  "articles": [],
+  "feed": "https://justinmath.com/feed.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "126e93595db2",
+  "origin": "discovered",
+  "name": "蘇劍林 / 科學空間",
+  "url": "https://spaces.ac.cn/",
+  "group": "中文原創",
+  "topics": "深度學習 / 數學推導",
+  "language": "zh-Hans",
+  "why": "中文世界少見願意把每一步推導寫完整的機器學習部落格，旋轉位置編碼即出自此處。",
+  "caveat": "簡體中文；推導密度高，適合帶著紙筆讀。",
+  "articles": [],
+  "feed": null,
+  "checked_by": "browser",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "966ac4da2213",
+  "origin": "discovered",
+  "name": "阮一峰的網路日誌",
+  "url": "https://www.ruanyifeng.com/blog/",
+  "group": "中文原創",
+  "topics": "科技週刊 / 程式 / 社會觀察",
+  "language": "zh-Hans",
+  "why": "二十年持續更新，每週科技愛好者週刊是穩定的發現入口。",
+  "caveat": "週刊以轉介為主；部分頁面有推廣。",
+  "articles": [],
+  "feed": "https://feeds.feedburner.com/ruanyifeng",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "fba8a60ea78c",
+  "origin": "discovered",
+  "name": "Huli",
+  "url": "https://blog.huli.tw/",
+  "group": "中文原創",
+  "topics": "前端 / 資訊安全 / 學習",
+  "language": "zh-Hant",
+  "why": "台灣工程師把瀏覽器與資安講得清楚又有條理，會示範如何查到底。",
+  "caveat": "以網頁技術為主。",
+  "articles": [],
+  "feed": "https://blog.huli.tw/atom.xml",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "ce1ed79d67e4",
+  "origin": "discovered",
+  "name": "Gea-Suan Lin's BLOG",
+  "url": "https://blog.gslin.org/",
+  "group": "中文原創",
+  "topics": "系統維運 / 網路 / 技術新聞",
+  "language": "zh-Hant",
+  "why": "台灣資深工程師近乎每日的技術筆記，能看到長年累積的判斷。",
+  "caveat": "多為短篇評註，需自行點回原始報導。",
+  "articles": [],
+  "feed": "https://blog.gslin.org/feed/",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "c63b2cd49d1c",
+  "origin": "discovered",
+  "name": "巷仔口社會學",
+  "url": "https://twstreetcorner.org/",
+  "group": "中文原創",
+  "topics": "社會學 / 台灣社會 / 公共書寫",
+  "language": "zh-Hant",
+  "why": "台灣社會學者把研究寫給街坊看，選題貼近日常。",
+  "caveat": "多位作者，立場與深度各異。",
+  "articles": [],
+  "feed": null,
+  "checked_by": "browser",
+  "checked_on": "2027-01-01"
+ },
+ {
+  "id": "ae02293632e6",
+  "origin": "discovered",
+  "name": "菜市場政治學",
+  "url": "https://whogovernstw.org/",
+  "group": "中文原創",
+  "topics": "政治學 / 選舉 / 國際關係",
+  "language": "zh-Hant",
+  "why": "政治學者用研究回應時事，常附資料與文獻。",
+  "caveat": "多位作者；時事文章請留意刊登時點。",
+  "articles": [],
+  "feed": "https://whogovernstw.org/feed/",
+  "checked_by": "script",
+  "checked_on": "2027-01-01"
+ }
+]

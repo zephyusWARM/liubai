@@ -1,0 +1,1262 @@
+[
+{
+"id": "article-9c000bbb96ca",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "article-70bd1f8e24a4",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "article-482178cab030",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-875afdfd9fae",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-03157a082772",
+"tier": 2,
+"link": "blocked"
+},
+{
+"id": "article-2f0169eda682",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-4fc9b81ebf37",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-f72f8658be0c",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-8a874f771103",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-be3da5eaadc8",
+"tier": 3,
+"link": "blocked"
+},
+{
+"id": "article-58ee9888c585",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "article-58a612ae9c95",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "article-9ec64ceb16ad",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-02bec84e7d49",
+"tier": 3,
+"link": "unchecked"
+},
+{
+"id": "article-ab66d9be6cfb",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-92938244670d",
+"tier": 2,
+"link": "blocked"
+},
+{
+"id": "article-733592e353fc",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-6cad5a022751",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "article-0c75a7136765",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-102e5dc4bc4c",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-35a9c75a93ef",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "lex-fridman-403-lisa-randall",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "lex-fridman-430-charan-ranganath",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "decision-f7a5783c3e4e",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "decision-742f2188eb77",
+"tier": 1,
+"link": "blocked"
+},
+{
+"id": "research-method-3480ab95b3aa",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "research-method-8b1df3be9cf0",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "research-method-67dd01692222",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "research-method-04ba92cc9ac4",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "research-method-dc367771f786",
+"tier": 1,
+"link": "blocked"
+},
+{
+"id": "research-method-9be8b2ab7e18",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "research-method-6e1c49f6e69b",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "research-method-6eaf50d44f3e",
+"tier": 2,
+"link": "blocked"
+},
+{
+"id": "mitchell2021",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "wei2023",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "arc22025",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "cooperation-ostrom-2010",
+"tier": 2,
+"link": "blocked"
+},
+{
+"id": "manzanilla_2015_teotihuacan",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "green_alam_petrie_2026_mohenjo_daro",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-6c3af6c43ef1",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-448b52c21b57",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-674a6c3e4d9e",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-a752b737ca82",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-a-5e52d3a02ea8",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-a-2d933d0696c5",
+"tier": 2,
+"link": "blocked"
+},
+{
+"id": "global-a-7511aa95a2e2",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-a-68c23c610a4b",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-a-457da9a82857",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-a-57dfbae390af",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-a-0275ec7e4604",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "global-cook-complex",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "global-woods-verb",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-thattai-naturelibrary",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-donald-gender",
+"tier": 3,
+"link": "dead"
+},
+{
+"id": "global-duflo-plumber",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-levins-model",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "global-gordon-measuring",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-gould-vrba",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-terada-senses",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-yanagi-paper",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-broeckling-resilience",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-shen-teaching",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-despret-intelligence",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-luhmann-art-issue",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-shalamov-translation",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-201d957272f0",
+"tier": 1,
+"link": "blocked"
+},
+{
+"id": "article-72e3217625bd",
+"tier": 2,
+"link": "blocked"
+},
+{
+"id": "article-d79b2306921e",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-44eae026cc3e",
+"tier": 3,
+"link": "blocked"
+},
+{
+"id": "article-eeaf709348c0",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-d373db6ab27a",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "article-b43bb42c523c",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-kabeer-sida2001",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-duflo-empowerment2012",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "counterargument-frankfurt1969",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "counterargument-hardin1968",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "counterargument-ioannidis2005",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "counterargument-vaninwagen1978",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-multilingual-nakai-cut",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-multilingual-simmel-stranger",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "global-multilingual-perec-search",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-multilingual-krenak-encounter",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "counterargument-illich1971-after",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "counterargument-greene1972-news",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-quality-depestre-art-poetique-1955",
+"tier": 3,
+"link": "unchecked"
+},
+{
+"id": "global-woods-resilience",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "belief-james-will-1896",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-levins-response1993",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-b80ecc76bc22",
+"tier": 3,
+"link": "blocked"
+},
+{
+"id": "nakamura-2006-small-living-beings",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "galton1907vox",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "galton1907ballot_hooker",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "vincent_expectation_management_2026",
+"tier": 3,
+"link": "blocked"
+},
+{
+"id": "yewande-taste-lagos-afar-2023",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "weber-wissenschaft-als-beruf-1919",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "lin-weiyun-openbook-polish-literature-20230201",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "schleiermacher-methoden-uebersezens-unimi-storig1963",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "bhasthi-coming-to-kannada-hakara2022",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "clements1916-succession-ch1-preface",
+"tier": 3,
+"link": "blocked"
+},
+{
+"id": "global-a-921a719af592",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "ingold2007-response-materials",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "ellis2019-mendel-pea-crosses",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "chomsky1959-review-verbal-behavior",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "jacobs1961-need-for-concentration",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "sahlins1972-original-affluent-society-2000-reprint",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "fisher1955-statistical-methods-scientific-induction",
+"tier": 3,
+"link": "blocked"
+},
+{
+"id": "neyman1956-note-ronald-fisher",
+"tier": 3,
+"link": "blocked"
+},
+{
+"id": "boursault-portrait-du-peintre-1663",
+"tier": 3,
+"link": "unchecked"
+},
+{
+"id": "wolfe-simon2011-arsenic-main-paper",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "dijkstra1968-goto-considered-harmful",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "wordsworth-preface1802-complete",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "encode-consortium2012-integrated-encyclopedia-main",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "darwin1868-colour-reply6386",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "altmann1974-observational-sampling",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "yamamoto2010-typography-software",
+"tier": 3,
+"link": "blocked"
+},
+{
+"id": "ellis2023-tci-blocks-opportunities",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "crawley2021-npr-montero-memoir",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "shapley1921-scale-universe-part-i",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "hubble1925-cepheids-spiral-nebulae",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "hooke1672-newton-light-colors-critique-birch1757",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "wang1998-qiang-womens-clothing",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "lie1994-cascading-html-proposal-v092",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "terada1933-scientist-and-intelligence",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "coase1937-nature-of-firm",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "soseki1914-my-individualism-lecture",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "kuhn1970-logic-discovery-psychology-research",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-cba7bc705f2c",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-6b7a391cbd9d",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-9bc316dbc62f",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "article-417254ac4835",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-208fda5a240f",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-3d43ffcc2e37",
+"tier": 1,
+"link": "blocked"
+},
+{
+"id": "article-7b48b91e930d",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "article-23938e5c094d",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-8e85b4cccd03",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-a0b244110e31",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-56152432c810",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "article-4e19ab2318c0",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-fbd9693887fe",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-9170caad9a10",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-3a8abd913611",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-1214166e03b7",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-0b6273be79b2",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "article-ff374eb1ad5b",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-6102feff4bff",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-e5ac9242fe68",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "lex-fridman-472-terence-tao",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "lex-fridman-475-demis-hassabis",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "ted-2307-yuval-noah-harari",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "decision-994964cc5cf7",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "research-method-dfb1c5ddfb53",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "research-method-0583abfc856e",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "research-method-cee61d344e4b",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "research-method-3d6ba2f917a5",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "research-method-44d3dfb66882",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "research-method-6a77edcaa44f",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "research-method-ac7c7365db09",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "research-method-142454000daf",
+"tier": 2,
+"link": "blocked"
+},
+{
+"id": "alphagozero2017",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "mirage2023",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "alphaevolve2025",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "arcresults2025",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "cooperation-boyd-richerson-2009",
+"tier": 2,
+"link": "blocked"
+},
+{
+"id": "fargher_blanton_heredia_espinoza_2022_tlaxcallan",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-7a9900d95cf7",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-f2331e7f8a3e",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-4408a9f3d4c8",
+"tier": 3,
+"link": "unchecked"
+},
+{
+"id": "article-b0221b3a79f6",
+"tier": 3,
+"link": "blocked"
+},
+{
+"id": "article-af40c6433f81",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-a-217af1cdb499",
+"tier": 2,
+"link": "blocked"
+},
+{
+"id": "global-a-2059be76d05d",
+"tier": 2,
+"link": "unchecked"
+},
+{
+"id": "global-a-bdac7e718765",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-a-e5b057b377bf",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "global-a-3bb9e6866fca",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-a-f37d4dcddb55",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-dijkstra-correctness",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "global-cook-gaps",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "global-eddy-encode2013",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "global-thattai-interview",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-donald-mentorloss",
+"tier": 2,
+"link": "unchecked"
+},
+{
+"id": "global-duflo-nurses",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "global-gordon-algorithms",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-altmann-transformation",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-terada-tea",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "global-nakaya-culture",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "global-rosa-resonance",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-sigaut-knives",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "global-shen-gelfand",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-luhmann-zettel",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "global-shalamov-prose",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "article-a952c0b53b15",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "article-dc251f7a3d24",
+"tier": 1,
+"link": "blocked"
+},
+{
+"id": "article-6ca90241ee1a",
+"tier": 3,
+"link": "blocked"
+},
+{
+"id": "article-ba38dd1f0848",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-8b002add380a",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-50a15a5987dc",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "article-b8005951e550",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-msimang-manifesto2014",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-kabeer-mdg2005",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "counterargument-deaton2010",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "counterargument-gouldlewontin1979_original",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "counterargument-imbens2009",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "counterargument-mayr1983",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-multilingual-nakai-structure",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-multilingual-simmel-metropolis",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "global-multilingual-benjamin-storyteller",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "global-multilingual-borges-tradition",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "global-multilingual-mauss-body",
+"tier": 1,
+"link": "unchecked"
+},
+{
+"id": "counterargument-postman1972-illich",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "global-quality-glissant-rien-vrai-2010",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "global-lamport-proof",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "belief-clifford-ethics-1877",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "counterargument-orzack-sober1993",
+"tier": 3,
+"link": "unchecked"
+},
+{
+"id": "article-d511485da76d",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "dialogue-alexander-eisenman-harmony-1983",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "krenak-bienal-first-conversation-2019",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "hooker1907mean",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "vincent_research_method_2026",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "yewande-nigerian-food-atlas-2023",
+"tier": 3,
+"link": "blocked"
+},
+{
+"id": "joerges-do-politics-have-artefacts-1999",
+"tier": 2,
+"link": "blocked"
+},
+{
+"id": "tanenbaum-torvalds-debate-oreilly-appendix-a-1999",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "korczak-prawo-dziecka-szacunku-wolnelektury-20171009",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "hampate-ba-tradition-vivante-bokundoli-ch8",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "kuramiling-reading-interruption-202607-thread",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "tansley1935-vegetational-concepts",
+"tier": 3,
+"link": "blocked"
+},
+{
+"id": "knappett2007-materials-with-materiality",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "fisher1936-mendel-rediscovered",
+"tier": 3,
+"link": "unchecked"
+},
+{
+"id": "akutagawa1927-bungeiteki-amari-ni",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "maccorquodale1970-chomsky-review",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "mumford1962-mother-jacobs-home-remedies",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "bhui2019-work-time-market-integration",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "pearson1955-statistical-concepts-reality",
+"tier": 3,
+"link": "blocked"
+},
+{
+"id": "moliere-critique-ecole-des-femmes-1663",
+"tier": 3,
+"link": "dead"
+},
+{
+"id": "moliere-impromptu-versailles-1682",
+"tier": 3,
+"link": "dead"
+},
+{
+"id": "redfield2010-arsenic-associated-bacteria",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "knuth1974-structured-programming-goto",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "coleridge-biographia-selected-chapters14-17-19",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "leguin1986-carrier-bag-theory-of-fiction",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "zheng-tsai-shen-market-fieldwork-20210405",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "nyamnjoh2024-convivial-scholarship",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "yamamoto2026-what-is-typography",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "crawley2023-sojo-homegoing-interview",
+"tier": 3,
+"link": "blocked"
+},
+{
+"id": "whistler-art-and-art-critics-1878",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "curtis1921-scale-universe-part-ii",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "newton1672-light-colors-original-letter",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "newton1672-answer-hooke-light-colors",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "barth1969-introduction-ethnic-boundaries",
+"tier": 2,
+"link": "unchecked"
+},
+{
+"id": "bos1994-cascading-html-critique-oct11",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "gordon2014-ecology-of-collective-behavior",
+"tier": 2,
+"link": "ok"
+},
+{
+"id": "alchian-demsetz1972-production-information-organization",
+"tier": 3,
+"link": "ok"
+},
+{
+"id": "lindblom1959-science-muddling-through",
+"tier": 1,
+"link": "ok"
+},
+{
+"id": "popper1970-normal-science-dangers",
+"tier": 2,
+"link": "ok"
+}
+]

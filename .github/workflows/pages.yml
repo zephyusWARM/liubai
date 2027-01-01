@@ -1,0 +1,28 @@
+name: 發布留白
+on:
+  push: {branches: [main]}
+  workflow_dispatch:
+  schedule: [{cron: "17 21 * * 6"}]  # 台北時間每週日 05:17 更新「近期新作」
+permissions: {contents: read}
+concurrency: {group: pages, cancel-in-progress: true}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python tools/update_recent.py
+      - run: python tools/build.py
+      - run: python -m unittest discover -s tests -v
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: dist}
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions: {pages: write, id-token: write}
+    environment: {name: github-pages, url: "${{ steps.d.outputs.page_url }}"}
+    steps:
+      - {id: d, uses: actions/deploy-pages@v4}

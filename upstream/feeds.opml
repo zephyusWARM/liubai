@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Quiet reading — verified feeds</title>
+  </head>
+  <body>
+    <outline type="rss" text="Simon Willison" title="Simon Willison" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net/" />
+    <outline type="rss" text="Lilian Weng" title="Lilian Weng" xmlUrl="https://lilianweng.github.io/index.xml" htmlUrl="https://lilianweng.github.io/" />
+    <outline type="rss" text="Andrej Karpathy" title="Andrej Karpathy" xmlUrl="https://karpathy.bearblog.dev/feed/" htmlUrl="https://karpathy.bearblog.dev/" />
+    <outline type="rss" text="Sebastian Raschka" title="Sebastian Raschka" xmlUrl="https://sebastianraschka.com/rss_feed.xml" htmlUrl="https://sebastianraschka.com/blog/" />
+    <outline type="rss" text="Chip Huyen" title="Chip Huyen" xmlUrl="https://huyenchip.com/feed.xml" htmlUrl="https://huyenchip.com/blog/" />
+    <outline type="rss" text="Eugene Yan" title="Eugene Yan" xmlUrl="https://eugeneyan.com/rss/" htmlUrl="https://eugeneyan.com/" />
+    <outline type="rss" text="Hamel Husain" title="Hamel Husain" xmlUrl="https://hamel.dev/index.xml" htmlUrl="https://hamel.dev/" />
+    <outline type="rss" text="Julia Evans" title="Julia Evans" xmlUrl="https://jvns.ca/atom.xml" htmlUrl="https://jvns.ca/" />
+    <outline type="rss" text="Martin Kleppmann" title="Martin Kleppmann" xmlUrl="https://feeds.feedburner.com/martinkl?format=xml" htmlUrl="https://martin.kleppmann.com/" />
+    <outline type="rss" text="Marc Brooker" title="Marc Brooker" xmlUrl="https://brooker.co.za/blog/rss.xml" htmlUrl="https://brooker.co.za/blog/" />
+    <outline type="rss" text="Hillel Wayne" title="Hillel Wayne" xmlUrl="https://www.hillelwayne.com/index.xml" htmlUrl="https://www.hillelwayne.com/" />
+    <outline type="rss" text="Rachel Thomas" title="Rachel Thomas" xmlUrl="https://rachel.fast.ai/index.xml" htmlUrl="https://rachel.fast.ai/" />
+    <outline type="rss" text="Sean Carroll" title="Sean Carroll" xmlUrl="https://preposterousuniverse.com/blog/feed/" htmlUrl="https://preposterousuniverse.com/blog/" />
+    <outline type="rss" text="Scott Aaronson" title="Scott Aaronson" xmlUrl="https://scottaaronson.blog/?feed=rss2" htmlUrl="https://scottaaronson.blog/" />
+    <outline type="rss" text="Terence Tao" title="Terence Tao" xmlUrl="https://terrytao.wordpress.com/feed/" htmlUrl="https://terrytao.wordpress.com/" />
+    <outline type="rss" text="C. Thi Nguyen" title="C. Thi Nguyen" xmlUrl="https://objectionable.net/feed/" htmlUrl="https://objectionable.net/public-philosophy/" />
+    <outline type="rss" text="Bret Devereaux / ACOUP" title="Bret Devereaux / ACOUP" xmlUrl="https://acoup.blog/feed/" htmlUrl="https://acoup.blog/" />
+    <outline type="rss" text="Ada Palmer / Ex Urbe" title="Ada Palmer / Ex Urbe" xmlUrl="https://www.exurbe.com/feed/" htmlUrl="https://www.exurbe.com/" />
+    <outline type="rss" text="Eric Schwitzgebel / The Splintered Mind" title="Eric Schwitzgebel / The Splintered Mind" xmlUrl="https://feeds.feedburner.com/blogspot/FHhv" htmlUrl="https://schwitzsplinters.blogspot.com/" />
+    <outline type="rss" text="Bret Victor" title="Bret Victor" xmlUrl="https://worrydream.com/feed.xml" htmlUrl="https://worrydream.com/" />
+    <outline type="rss" text="Jason Cohen" title="Jason Cohen" xmlUrl="https://longform.asmartbear.com/index.xml" htmlUrl="https://longform.asmartbear.com/" />
+    <outline type="rss" text="Patrick McKenzie" title="Patrick McKenzie" xmlUrl="https://www.bitsaboutmoney.com/archive/rss/" htmlUrl="https://www.bitsaboutmoney.com/" />
+    <outline type="rss" text="David George Haskell" title="David George Haskell" xmlUrl="https://dghaskell.com/feed/" htmlUrl="https://dghaskell.com/short-essays-and-op-eds/" />
+    <outline type="rss" text="Matteo Collina" title="Matteo Collina" xmlUrl="https://adventures.nodeland.dev/rss" htmlUrl="https://adventures.nodeland.dev/archive/" />
+    <outline type="rss" text="Charity Majors" title="Charity Majors" xmlUrl="https://charity.wtf/feed" htmlUrl="https://charity.wtf/" />
+    <outline type="rss" text="Cathy Day" title="Cathy Day" xmlUrl="https://feeds.feedburner.com/CathyDayTheBigThing" htmlUrl="https://cathyday.com/" />
+    <outline type="rss" text="Dot Porter" title="Dot Porter" xmlUrl="https://www.dotporterdigital.org/feed/" htmlUrl="https://www.dotporterdigital.org/" />
+    <outline type="rss" text="T. R. Shankar Raman" title="T. R. Shankar Raman" xmlUrl="https://shankarraman.in/feed/" htmlUrl="https://shankarraman.in/" />
+    <outline type="rss" text="John Gruber" title="John Gruber" xmlUrl="https://daringfireball.net/feeds/main" htmlUrl="https://daringfireball.net/" />
+    <outline type="rss" text="黃豆泥／黃彥霖 mashbean" title="黃豆泥／黃彥霖 mashbean" xmlUrl="https://mashbean.net/rss.xml" htmlUrl="https://mashbean.net/" />
+    <outline type="rss" text="Brian Balfour" title="Brian Balfour" xmlUrl="https://blog.brianbalfour.com/feed" htmlUrl="https://blog.brianbalfour.com/" />
+    <outline type="rss" text="Benedict Evans" title="Benedict Evans" xmlUrl="https://www.ben-evans.com/benedictevans?format=rss" htmlUrl="https://www.ben-evans.com/benedictevans" />
+    <outline type="rss" text="Aswath Damodaran" title="Aswath Damodaran" xmlUrl="https://aswathdamodaran.blogspot.com/feeds/posts/default" htmlUrl="https://aswathdamodaran.blogspot.com/" />
+    <outline type="rss" text="Byrne Hobart" title="Byrne Hobart" xmlUrl="https://www.thediff.co/archive/rss/" htmlUrl="https://www.thediff.co/" />
+    <outline type="rss" text="Carl Zimmer" title="Carl Zimmer" xmlUrl="https://carlzimmer.com/feed/" htmlUrl="https://carlzimmer.com/category/blog/" />
+    <outline type="rss" text="Agnes Callard" title="Agnes Callard" xmlUrl="https://thepointmag.com/author/acallard/feed/" htmlUrl="https://thepointmag.com/author/acallard" />
+    <outline type="rss" text="Philip Ball" title="Philip Ball" xmlUrl="https://www.quantamagazine.org/authors/philip-ball/feed/" htmlUrl="https://www.quantamagazine.org/authors/philip-ball/" />
+    <outline type="rss" text="Jay Alammar" title="Jay Alammar" xmlUrl="https://newsletter.languagemodels.co/feed" htmlUrl="https://newsletter.languagemodels.co/" />
+    <outline type="rss" text="Ethan Mollick" title="Ethan Mollick" xmlUrl="https://www.oneusefulthing.org/feed" htmlUrl="https://www.oneusefulthing.org/" />
+    <outline type="rss" text="許明恩／區塊勢" title="許明恩／區塊勢" xmlUrl="https://www.blocktrend.today/feed" htmlUrl="https://www.blocktrend.today/" />
+    <outline type="rss" text="Jaipreet Virdi" title="Jaipreet Virdi" xmlUrl="https://jaivirdi.com/feed/" htmlUrl="https://jaivirdi.com/writing/" />
+    <outline type="rss" text="黃宥茹" title="黃宥茹" xmlUrl="https://www.newsmarket.com.tw/mag/author/author342/feed" htmlUrl="https://www.newsmarket.com.tw/mag/author/author342" />
+    <outline type="rss" text="Yu Dae-chil / 유대칠" title="Yu Dae-chil / 유대칠" xmlUrl="https://rss.blog.naver.com/ockhamtextus.xml" htmlUrl="https://blog.naver.com/ockhamtextus" />
+    <outline type="rss" text="Jessica B. Harris" title="Jessica B. Harris" xmlUrl="https://64parishes.org/authors/jessica-b-harris/feed" htmlUrl="https://64parishes.org/authors/jessica-b-harris" />
+    <outline type="rss" text="藤井一至 / Kazumichi Fujii" title="藤井一至 / Kazumichi Fujii" xmlUrl="https://note.com/virtualsoil/rss" htmlUrl="https://note.com/virtualsoil" />
+    <outline type="rss" text="Ozoz Sokoh" title="Ozoz Sokoh" xmlUrl="https://www.feastafrique.com/writing?format=rss" htmlUrl="https://www.feastafrique.com/writing" />
+    <outline type="rss" text="Glenn Diaz" title="Glenn Diaz" xmlUrl="https://glenndiaz.ph/feed/" htmlUrl="https://glenndiaz.ph/" />
+    <outline type="rss" text="Christopher Brown" title="Christopher Brown" xmlUrl="https://fieldnotes.christopherbrown.com/feed" htmlUrl="https://fieldnotes.christopherbrown.com/" />
+    <outline type="rss" text="胡冠中 / Hu Kuan-chung" title="胡冠中 / Hu Kuan-chung" xmlUrl="https://www.newsmarket.com.tw/mag/author/author127/feed" htmlUrl="https://www.newsmarket.com.tw/mag/author/author127" />
+    <outline type="rss" text="平田はる香 (Haruka Hirata)" title="平田はる香 (Haruka Hirata)" xmlUrl="https://note.com/wazawazapan/rss" htmlUrl="https://note.com/wazawazapan" />
+    <outline type="rss" text="土門蘭 (Ran Domon)" title="土門蘭 (Ran Domon)" xmlUrl="https://note.com/yorusube/rss" htmlUrl="https://note.com/yorusube" />
+    <outline type="rss" text="盧勁馳" title="盧勁馳" xmlUrl="https://www.linking.vision/archives/author/author00156/feed" htmlUrl="https://www.linking.vision/archives/author/author00156" />
+    <outline type="rss" text="賴慈芸／翻譯偵探事務所" title="賴慈芸／翻譯偵探事務所" xmlUrl="https://tysharon.blogspot.com/feeds/posts/default" htmlUrl="https://tysharon.blogspot.com/" />
+    <outline type="rss" text="Miya（小太陽）" title="Miya（小太陽）" xmlUrl="https://miya-little-sun.blogspot.com/feeds/posts/default" htmlUrl="https://miya-little-sun.blogspot.com/" />
+    <outline type="rss" text="沐羽" title="沐羽" xmlUrl="https://www.mukyu.online/blog-feed.xml" htmlUrl="https://www.mukyu.online/" />
+    <outline type="rss" text="林登山人製鞋所（鞋匠回憶錄）" title="林登山人製鞋所（鞋匠回憶錄）" xmlUrl="https://os-lindenberger.blogspot.com/feeds/posts/default" htmlUrl="https://os-lindenberger.blogspot.com/" />
+    <outline type="rss" text="Alon Levy" title="Alon Levy" xmlUrl="https://pedestrianobservations.com/feed/" htmlUrl="https://pedestrianobservations.com/" />
+    <outline type="rss" text="Marina Garcés" title="Marina Garcés" xmlUrl="https://www.marinagarces.com/feeds/posts/default" htmlUrl="https://www.marinagarces.com/" />
+    <outline type="rss" text="Bruno Latour" title="Bruno Latour" xmlUrl="https://www.bruno-latour.fr/rss.xml" htmlUrl="https://www.bruno-latour.fr/" />
+    <outline type="rss" text="Jarrett Walker" title="Jarrett Walker" xmlUrl="https://humantransit.org/feed" htmlUrl="https://humantransit.org/about" />
+    <outline type="rss" text="Amador Fernández-Savater" title="Amador Fernández-Savater" xmlUrl="https://www.eldiario.es/rss/category/author/520018/" htmlUrl="https://www.eldiario.es/autores/amador_fernandez-savater/" />
+    <outline type="rss" text="Robin Wood" title="Robin Wood" xmlUrl="https://www.robin-wood.co.uk/feed/" htmlUrl="https://www.robin-wood.co.uk/about/" />
+    <outline type="rss" text="Peter Follansbee" title="Peter Follansbee" xmlUrl="https://pfollansbee.wordpress.com/feed/" htmlUrl="https://pfollansbee.wordpress.com/" />
+    <outline type="rss" text="Ramachandra Guha" title="Ramachandra Guha" xmlUrl="https://ramachandraguha.in/feed" htmlUrl="https://ramachandraguha.in/" />
+    <outline type="rss" text="Don Norman" title="Don Norman" xmlUrl="https://jnd.org/feed/" htmlUrl="https://jnd.org/" />
+    <outline type="rss" text="Athene Donald" title="Athene Donald" xmlUrl="https://occamstypewriter.org/athenedonald/feed/" htmlUrl="https://occamstypewriter.org/athenedonald/" />
+    <outline type="rss" text="Варлам Шаламов / Varlam Shalamov" title="Варлам Шаламов / Varlam Shalamov" xmlUrl="https://shalamov.ru/feeds/news/ru/" htmlUrl="https://shalamov.ru/library/21/45.html" />
+    <outline type="rss" text="Sisonke Msimang" title="Sisonke Msimang" xmlUrl="https://www.theguardian.com/profile/sisonke-msimang/rss" htmlUrl="https://www.theguardian.com/profile/sisonke-msimang" />
+    <outline type="rss" text="Naila Kabeer" title="Naila Kabeer" xmlUrl="https://nailakabeer.net/feed/" htmlUrl="https://nailakabeer.net/" />
+    <outline type="rss" text="朱家安／朱家安不要偷懶了" title="朱家安／朱家安不要偷懶了" xmlUrl="https://news.readmoo.com/category/columns/kris/feed/" htmlUrl="https://news.readmoo.com/category/columns/kris/" />
+  </body>
+</opml>
