@@ -28,7 +28,7 @@ def work_entry(p):
         "authorship_note": None, "source_name": p["source_name"], "source_url": p["source_url"], "language": p["language"],
         "format": "text_article", "format_labels": [], "why_read": p["why_read"], "guide": p["guide"], "question": p["question"],
         "caveat": p["caveat"], "objection": p["objection"], "availability": "2027年1月可免費閱讀；之後的存取條件可能改變。", "reading_scope_note": p["read_scope"],
-        "reading_minutes_estimate": minutes(p)+" 分鐘（依字數推估）", "content_notes": [], "topics": [p["topic"]], "topic": p["topic"], "tags": [],
+        "reading_minutes_estimate": minutes(p)+" 分鐘（依字數推估）", "content_notes": p.get("content_notes") or [], "topics": [p["field"]], "topic": p["field"], "tags": [p["topic"]],
         "dates": {"display_date": p["published"], "precision": "day" if day else "partial"} if p["published"] else {},
         "underlying_book": None, "contributors": [{"name": a, "role": "author"} for a in p["authors"]], "duration": {}, "chapter_links": [],
         "admission_status": "qualified", "verification_status": "reviewed_2027", "vetted_scope_note": p["read_scope"], "verification_checked_on": p["reviewed_on"]}
@@ -38,7 +38,7 @@ def day_card(date, e):
     if isinstance(mins, list): mins = "–".join(map(str, mins))
     new = e["verification_status"] == "reviewed_2027"
     return {"id": "day-"+date, "author": "、".join(e["authors"]) or e["source_name"], "title": e["title"], "url": e["url"],
-        "published_date": (e.get("dates") or {}).get("display_date"), "language": e["language"], "topic": e.get("topic") or (e.get("topics") or [""])[0],
+        "published_date": (e.get("dates") or {}).get("display_date"), "language": e["language"], "topic": " · ".join([e.get("topic") or (e.get("topics") or [""])[0]] + (e.get("tags") or [] if new else [])),
         "reading_minutes_estimate": mins, "why_read": e.get("why_read") or "", "guide": e["guide"], "caveat": e["caveat"], "question": e.get("question"),
         "objection": e.get("objection"), "content_notes": e.get("content_notes") or [], "access": "free", "access_label": "核對時可免費閱讀", "reading_date": date,
         "access_checked_at": e["verification_checked_on"], "sourceId": None, "verification": "full_text_read",

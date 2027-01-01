@@ -28,7 +28,8 @@ def pool():
     up, tiers = read("upstream/data.json"), {w["id"]: w for w in read("data/tiers.json")}
     held, rows = [], []
     for p in read("data/picks.json"):
-        rows.append(dict(id=p["id"], authors=p["authors"], topic=p["topic"], language=p["language"], new=True, rank=60-2*(p["total"]-19), long=p["words"] > (14000 if p["language"][:2] in ("zh","ja","ko") else 8000)))
+        if not p["daily"]: continue
+        rows.append(dict(id=p["id"], authors=p["authors"], topic=p["field"], language=p["language"], new=True, rank=60-2*(p["total"]-19), long=p["words"] > (14000 if p["language"][:2] in ("zh","ja","ko") else 8000)))
     for e in up["collection"]["entries"]:
         t = tiers.get(e["id"])
         if not t: continue

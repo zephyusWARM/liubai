@@ -1,7 +1,7 @@
 import datetime as dt, json, pathlib, sys, unittest
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT/"tools"))
-import build, feeds, make_calendar, update_recent
+import build, feeds, make_calendar, merge_picks, update_recent
 
 class Site(unittest.TestCase):
     @classmethod
@@ -34,6 +34,15 @@ class Calendar(unittest.TestCase):
             a = int(d["work"][1:]) % 40
             if a in last: self.assertGreater(i-last[a], 14)
             last[a] = i
+
+class Merge(unittest.TestCase):
+    P = dict(url="https://e.org/a", title="t", why_read="錯", objection="甲", scores=dict.fromkeys(merge_picks.AXES, 4))
+    def run_one(self, **j): return merge_picks.merge([self.P, self.P], {"e.org/a": dict(dict(verdict="accept", scores=dict.fromkeys(merge_picks.AXES, 4), fixes={"why_read": "對", "id": "x"}), **j)}, "d")
+    def test_套用修正且去重(self):
+        r = self.run_one(); self.assertEqual(len(r), 1); self.assertEqual(r[0]["why_read"], "對"); self.assertTrue(r[0]["id"].startswith("pick-"))
+    def test_退件與未達門檻不收(self):
+        self.assertEqual(self.run_one(verdict="reject"), []); self.assertEqual(self.run_one(verdict="unread"), [])
+        self.assertEqual(self.run_one(scores=dict(dict.fromkeys(merge_picks.AXES, 5), insight=3)), [])
 
 class Feeds(unittest.TestCase):
     def test_解析rss與atom(self):

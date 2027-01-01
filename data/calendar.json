@@ -167,7 +167,7 @@
 },
 {
 "date": "2027-01-14",
-"work": "decision-f7a5783c3e4e"
+"work": "pick-da3dcc0fa1fe"
 },
 {
 "date": "2027-01-15",
@@ -183,19 +183,19 @@
 },
 {
 "date": "2027-01-18",
-"work": "dialogue-alexander-eisenman-harmony-1983"
+"work": "decision-f7a5783c3e4e"
 },
 {
 "date": "2027-01-19",
-"work": "ellis2023-tci-blocks-opportunities"
+"work": "dialogue-alexander-eisenman-harmony-1983"
 },
 {
 "date": "2027-01-20",
-"work": "global-cook-complex"
+"work": "pick-6f69f139562e"
 },
 {
 "date": "2027-01-21",
-"work": "global-dijkstra-correctness"
+"work": "ellis2023-tci-blocks-opportunities"
 },
 {
 "date": "2027-01-22",
@@ -203,487 +203,671 @@
 },
 {
 "date": "2027-01-23",
-"work": "decision-742f2188eb77"
+"work": "pick-2f72d211a612"
 },
 {
 "date": "2027-01-24",
-"work": "global-duflo-nurses"
+"work": "decision-742f2188eb77"
 },
 {
 "date": "2027-01-25",
-"work": "global-eddy-encode2013"
+"work": "global-cook-complex"
 },
 {
 "date": "2027-01-26",
-"work": "leguin1986-carrier-bag-theory-of-fiction"
+"work": "pick-550028d8339f"
 },
 {
 "date": "2027-01-27",
-"work": "research-method-ac7c7365db09"
+"work": "global-dijkstra-correctness"
 },
 {
 "date": "2027-01-28",
-"work": "lindblom1959-science-muddling-through"
+"work": "global-eddy-encode2013"
 },
 {
 "date": "2027-01-29",
-"work": "global-levins-model"
+"work": "leguin1986-carrier-bag-theory-of-fiction"
 },
 {
 "date": "2027-01-30",
-"work": "mitchell2021"
-},
-{
-"date": "2027-01-31",
 "work": "research-method-44d3dfb66882"
 },
 {
+"date": "2027-01-31",
+"work": "global-duflo-nurses"
+},
+{
 "date": "2027-02-01",
-"work": "sahlins1972-original-affluent-society-2000-reprint"
+"work": "pick-88d27ca42953"
 },
 {
 "date": "2027-02-02",
-"work": "research-method-dc367771f786"
+"work": "global-levins-model"
 },
 {
 "date": "2027-02-03",
-"work": "article-56152432c810"
+"work": "pick-aa293183cb9a"
 },
 {
 "date": "2027-02-04",
-"work": "global-a-0275ec7e4604"
+"work": "research-method-ac7c7365db09"
 },
 {
 "date": "2027-02-05",
-"work": "article-58a612ae9c95"
+"work": "article-56152432c810"
 },
 {
 "date": "2027-02-06",
-"work": "global-multilingual-benjamin-storyteller"
+"work": "mitchell2021"
 },
 {
 "date": "2027-02-07",
-"work": "global-luhmann-zettel"
+"work": "research-method-dc367771f786"
 },
 {
 "date": "2027-02-08",
-"work": "global-nakaya-culture"
+"work": "article-58a612ae9c95"
 },
 {
 "date": "2027-02-09",
-"work": "global-shalamov-prose"
+"work": "pick-623cf7d6bc3b"
 },
 {
 "date": "2027-02-10",
-"work": "global-multilingual-mauss-body"
+"work": "lindblom1959-science-muddling-through"
 },
 {
 "date": "2027-02-11",
-"work": "global-multilingual-borges-tradition"
+"work": "pick-b23f318a6ec5"
 },
 {
 "date": "2027-02-12",
-"work": "korczak-prawo-dziecka-szacunku-wolnelektury-20171009"
+"work": "global-luhmann-zettel"
 },
 {
 "date": "2027-02-13",
-"work": "global-terada-tea"
+"work": "sahlins1972-original-affluent-society-2000-reprint"
 },
 {
 "date": "2027-02-14",
-"work": "soseki1914-my-individualism-lecture"
+"work": "pick-29825323f387"
 },
 {
 "date": "2027-02-15",
-"work": "global-multilingual-simmel-metropolis"
+"work": "global-multilingual-benjamin-storyteller"
 },
 {
 "date": "2027-02-16",
-"work": "global-sigaut-knives"
+"work": "pick-16cf9b5cfdb9"
 },
 {
 "date": "2027-02-17",
-"work": "article-03157a082772"
+"work": "pick-3e76bee306e2"
 },
 {
 "date": "2027-02-18",
-"work": "global-cook-gaps"
+"work": "pick-a1a0b3244a77"
 },
 {
 "date": "2027-02-19",
-"work": "weber-wissenschaft-als-beruf-1919"
+"work": "global-a-0275ec7e4604"
 },
 {
 "date": "2027-02-20",
-"work": "research-method-6e1c49f6e69b"
+"work": "pick-cde6ef6819b1"
 },
 {
 "date": "2027-02-21",
-"work": "article-0c75a7136765"
+"work": "pick-44b343bc7381"
 },
 {
 "date": "2027-02-22",
-"work": "article-9ec64ceb16ad"
+"work": "global-multilingual-borges-tradition"
 },
 {
 "date": "2027-02-23",
-"work": "article-1214166e03b7"
+"work": "global-cook-gaps"
 },
 {
 "date": "2027-02-24",
-"work": "article-35a9c75a93ef"
+"work": "pick-8f14e3c457be"
 },
 {
 "date": "2027-02-25",
-"work": "article-d79b2306921e"
+"work": "global-nakaya-culture"
 },
 {
 "date": "2027-02-26",
-"work": "article-2f0169eda682"
+"work": "pick-ba817b5a5529"
 },
 {
 "date": "2027-02-27",
-"work": "article-208fda5a240f"
+"work": "research-method-6e1c49f6e69b"
 },
 {
 "date": "2027-02-28",
-"work": "article-72e3217625bd"
+"work": "pick-94e69492353f"
 },
 {
 "date": "2027-03-01",
-"work": "article-4e19ab2318c0"
+"work": "pick-8bc7bea90c07"
 },
 {
 "date": "2027-03-02",
-"work": "article-3a8abd913611"
+"work": "global-sigaut-knives"
 },
 {
 "date": "2027-03-03",
-"work": "article-482178cab030"
+"work": "pick-ca1d1c9dc364"
 },
 {
 "date": "2027-03-04",
-"work": "lin-weiyun-openbook-polish-literature-20230201"
+"work": "pick-c6a6bf5ada2a"
 },
 {
 "date": "2027-03-05",
-"work": "article-417254ac4835"
+"work": "global-terada-tea"
 },
 {
 "date": "2027-03-06",
-"work": "article-4fc9b81ebf37"
+"work": "pick-1cdc9a91faf6"
 },
 {
 "date": "2027-03-07",
-"work": "article-674a6c3e4d9e"
+"work": "pick-8f78e4d207e0"
 },
 {
 "date": "2027-03-08",
-"work": "article-6b7a391cbd9d"
+"work": "global-shalamov-prose"
 },
 {
 "date": "2027-03-09",
-"work": "article-875afdfd9fae"
+"work": "pick-fd9ea3723555"
 },
 {
 "date": "2027-03-10",
-"work": "article-9170caad9a10"
+"work": "korczak-prawo-dziecka-szacunku-wolnelektury-20171009"
 },
 {
 "date": "2027-03-11",
-"work": "article-92938244670d"
+"work": "pick-0f628ca52f69"
 },
 {
 "date": "2027-03-12",
-"work": "zheng-tsai-shen-market-fieldwork-20210405"
+"work": "pick-f17ae35d5daa"
 },
 {
 "date": "2027-03-13",
-"work": "article-b43bb42c523c"
+"work": "article-9ec64ceb16ad"
 },
 {
 "date": "2027-03-14",
-"work": "article-f72f8658be0c"
+"work": "pick-8913cddf0736"
 },
 {
 "date": "2027-03-15",
-"work": "wang1998-qiang-womens-clothing"
+"work": "pick-9a32f8c2d86c"
 },
 {
 "date": "2027-03-16",
-"work": "global-multilingual-simmel-stranger"
+"work": "article-d79b2306921e"
 },
 {
 "date": "2027-03-17",
-"work": "terada1933-scientist-and-intelligence"
+"work": "pick-61f0f26ba910"
 },
 {
 "date": "2027-03-18",
-"work": "article-ab66d9be6cfb"
+"work": "soseki1914-my-individualism-lecture"
 },
 {
 "date": "2027-03-19",
-"work": "article-e5ac9242fe68"
+"work": "pick-e0c11f637bf5"
 },
 {
 "date": "2027-03-20",
-"work": "article-eeaf709348c0"
+"work": "pick-13eff93a6b25"
 },
 {
 "date": "2027-03-21",
-"work": "barth1969-introduction-ethnic-boundaries"
+"work": "pick-286a6be97344"
 },
 {
 "date": "2027-03-22",
-"work": "article-ff374eb1ad5b"
+"work": "wang1998-qiang-womens-clothing"
 },
 {
 "date": "2027-03-23",
-"work": "coase1937-nature-of-firm"
+"work": "article-1214166e03b7"
 },
 {
 "date": "2027-03-24",
-"work": "counterargument-mayr1983"
+"work": "pick-db4e97fa5d01"
 },
 {
 "date": "2027-03-25",
-"work": "crawley2021-npr-montero-memoir"
+"work": "global-multilingual-mauss-body"
 },
 {
 "date": "2027-03-26",
-"work": "dijkstra1968-goto-considered-harmful"
+"work": "weber-wissenschaft-als-beruf-1919"
 },
 {
 "date": "2027-03-27",
-"work": "belief-james-will-1896"
+"work": "pick-17a0befb78f1"
 },
 {
 "date": "2027-03-28",
-"work": "cooperation-boyd-richerson-2009"
+"work": "article-03157a082772"
 },
 {
 "date": "2027-03-29",
-"work": "article-cba7bc705f2c"
+"work": "pick-868e563741f3"
 },
 {
 "date": "2027-03-30",
-"work": "counterargument-illich1971-after"
+"work": "article-208fda5a240f"
 },
 {
 "date": "2027-03-31",
-"work": "galton1907vox"
+"work": "pick-940551c3b81e"
 },
 {
 "date": "2027-04-01",
-"work": "global-a-2d933d0696c5"
+"work": "global-multilingual-simmel-metropolis"
 },
 {
 "date": "2027-04-02",
-"work": "cooperation-ostrom-2010"
+"work": "article-2f0169eda682"
 },
 {
 "date": "2027-04-03",
-"work": "global-a-5e52d3a02ea8"
+"work": "pick-c748db324492"
 },
 {
 "date": "2027-04-04",
-"work": "counterargument-postman1972-illich"
+"work": "lin-weiyun-openbook-polish-literature-20230201"
 },
 {
 "date": "2027-04-05",
-"work": "global-a-921a719af592"
+"work": "article-3a8abd913611"
 },
 {
 "date": "2027-04-06",
-"work": "global-gould-vrba"
+"work": "pick-7420fca1842c"
 },
 {
 "date": "2027-04-07",
-"work": "counterargument-hardin1968"
+"work": "article-417254ac4835"
 },
 {
 "date": "2027-04-08",
-"work": "global-woods-verb"
+"work": "terada1933-scientist-and-intelligence"
 },
 {
 "date": "2027-04-09",
-"work": "global-donald-mentorloss"
+"work": "pick-6b50a8893593"
 },
 {
 "date": "2027-04-10",
-"work": "mirage2023"
+"work": "article-482178cab030"
 },
 {
 "date": "2027-04-11",
-"work": "gordon2014-ecology-of-collective-behavior"
+"work": "pick-cabcbe4e8010"
 },
 {
 "date": "2027-04-12",
-"work": "global-a-217af1cdb499"
+"work": "article-72e3217625bd"
 },
 {
 "date": "2027-04-13",
-"work": "redfield2010-arsenic-associated-bacteria"
+"work": "article-4fc9b81ebf37"
 },
 {
 "date": "2027-04-14",
-"work": "global-lamport-proof"
+"work": "article-875afdfd9fae"
 },
 {
 "date": "2027-04-15",
-"work": "tanenbaum-torvalds-debate-oreilly-appendix-a-1999"
+"work": "pick-ee3c38290168"
 },
 {
 "date": "2027-04-16",
-"work": "newton1672-light-colors-original-letter"
+"work": "article-9170caad9a10"
 },
 {
 "date": "2027-04-17",
-"work": "bhasthi-coming-to-kannada-hakara2022"
+"work": "pick-c23b0c9e9ab7"
 },
 {
 "date": "2027-04-18",
-"work": "global-duflo-plumber"
+"work": "article-0c75a7136765"
 },
 {
 "date": "2027-04-19",
-"work": "global-thattai-naturelibrary"
+"work": "article-b43bb42c523c"
 },
 {
 "date": "2027-04-20",
-"work": "wordsworth-preface1802-complete"
+"work": "pick-90e07ef506dc"
 },
 {
 "date": "2027-04-21",
-"work": "global-kabeer-mdg2005"
+"work": "article-ab66d9be6cfb"
 },
 {
 "date": "2027-04-22",
-"work": "kuhn1970-logic-discovery-psychology-research"
+"work": "article-92938244670d"
 },
 {
 "date": "2027-04-23",
-"work": "jacobs1961-need-for-concentration"
+"work": "pick-28339f6f9d42"
 },
 {
 "date": "2027-04-24",
-"work": "popper1970-normal-science-dangers"
+"work": "article-eeaf709348c0"
 },
 {
 "date": "2027-04-25",
-"work": "article-102e5dc4bc4c"
+"work": "pick-9291b46b512c"
 },
 {
 "date": "2027-04-26",
-"work": "joerges-do-politics-have-artefacts-1999"
+"work": "article-f72f8658be0c"
 },
 {
 "date": "2027-04-27",
-"work": "research-method-142454000daf"
+"work": "article-e5ac9242fe68"
 },
 {
 "date": "2027-04-28",
-"work": "mumford1962-mother-jacobs-home-remedies"
+"work": "article-6b7a391cbd9d"
 },
 {
 "date": "2027-04-29",
-"work": "research-method-3d6ba2f917a5"
+"work": "article-cba7bc705f2c"
 },
 {
 "date": "2027-04-30",
-"work": "article-a952c0b53b15"
+"work": "article-4e19ab2318c0"
 },
 {
 "date": "2027-05-01",
-"work": "article-f2331e7f8a3e"
+"work": "barth1969-introduction-ethnic-boundaries"
 },
 {
 "date": "2027-05-02",
-"work": "research-method-6eaf50d44f3e"
+"work": "pick-56f6df4b9e98"
 },
 {
 "date": "2027-05-03",
-"work": "global-a-2059be76d05d"
+"work": "global-multilingual-simmel-stranger"
 },
 {
 "date": "2027-05-04",
-"work": "global-a-3bb9e6866fca"
+"work": "counterargument-mayr1983"
 },
 {
 "date": "2027-05-05",
-"work": "global-a-457da9a82857"
+"work": "crawley2021-npr-montero-memoir"
 },
 {
 "date": "2027-05-06",
-"work": "global-a-bdac7e718765"
+"work": "dijkstra1968-goto-considered-harmful"
 },
 {
 "date": "2027-05-07",
-"work": "research-method-9be8b2ab7e18"
+"work": "article-674a6c3e4d9e"
 },
 {
 "date": "2027-05-08",
-"work": "global-despret-intelligence"
+"work": "belief-james-will-1896"
 },
 {
 "date": "2027-05-09",
-"work": "research-method-cee61d344e4b"
+"work": "coase1937-nature-of-firm"
 },
 {
 "date": "2027-05-10",
-"work": "global-a-57dfbae390af"
+"work": "galton1907vox"
 },
 {
 "date": "2027-05-11",
-"work": "global-multilingual-krenak-encounter"
+"work": "global-a-2d933d0696c5"
 },
 {
 "date": "2027-05-12",
-"work": "global-multilingual-nakai-cut"
+"work": "zheng-tsai-shen-market-fieldwork-20210405"
 },
 {
 "date": "2027-05-13",
-"work": "global-terada-senses"
+"work": "global-a-5e52d3a02ea8"
 },
 {
 "date": "2027-05-14",
-"work": "global-shen-gelfand"
+"work": "cooperation-boyd-richerson-2009"
 },
 {
 "date": "2027-05-15",
-"work": "global-rosa-resonance"
+"work": "pick-9616d3e58735"
 },
 {
 "date": "2027-05-16",
-"work": "hampate-ba-tradition-vivante-bokundoli-ch8"
+"work": "global-a-921a719af592"
 },
 {
 "date": "2027-05-17",
-"work": "global-multilingual-perec-search"
+"work": "article-35a9c75a93ef"
 },
 {
 "date": "2027-05-18",
-"work": "krenak-bienal-first-conversation-2019"
+"work": "global-gould-vrba"
 },
 {
 "date": "2027-05-19",
-"work": "nakamura-2006-small-living-beings"
+"work": "cooperation-ostrom-2010"
 },
 {
 "date": "2027-05-20",
-"work": "yamamoto2026-what-is-typography"
+"work": "global-woods-verb"
 },
 {
 "date": "2027-05-21",
-"work": "global-yanagi-paper"
+"work": "redfield2010-arsenic-associated-bacteria"
 },
 {
 "date": "2027-05-22",
-"work": "global-shen-teaching"
+"work": "article-ff374eb1ad5b"
 },
 {
 "date": "2027-05-23",
+"work": "gordon2014-ecology-of-collective-behavior"
+},
+{
+"date": "2027-05-24",
+"work": "counterargument-hardin1968"
+},
+{
+"date": "2027-05-25",
+"work": "tanenbaum-torvalds-debate-oreilly-appendix-a-1999"
+},
+{
+"date": "2027-05-26",
+"work": "bhasthi-coming-to-kannada-hakara2022"
+},
+{
+"date": "2027-05-27",
+"work": "counterargument-illich1971-after"
+},
+{
+"date": "2027-05-28",
+"work": "newton1672-light-colors-original-letter"
+},
+{
+"date": "2027-05-29",
+"work": "global-a-217af1cdb499"
+},
+{
+"date": "2027-05-30",
+"work": "mirage2023"
+},
+{
+"date": "2027-05-31",
+"work": "wordsworth-preface1802-complete"
+},
+{
+"date": "2027-06-01",
+"work": "counterargument-postman1972-illich"
+},
+{
+"date": "2027-06-02",
+"work": "global-duflo-plumber"
+},
+{
+"date": "2027-06-03",
+"work": "global-donald-mentorloss"
+},
+{
+"date": "2027-06-04",
+"work": "global-kabeer-mdg2005"
+},
+{
+"date": "2027-06-05",
+"work": "article-102e5dc4bc4c"
+},
+{
+"date": "2027-06-06",
+"work": "global-lamport-proof"
+},
+{
+"date": "2027-06-07",
+"work": "jacobs1961-need-for-concentration"
+},
+{
+"date": "2027-06-08",
+"work": "global-thattai-naturelibrary"
+},
+{
+"date": "2027-06-09",
+"work": "joerges-do-politics-have-artefacts-1999"
+},
+{
+"date": "2027-06-10",
+"work": "article-a952c0b53b15"
+},
+{
+"date": "2027-06-11",
+"work": "kuhn1970-logic-discovery-psychology-research"
+},
+{
+"date": "2027-06-12",
+"work": "mumford1962-mother-jacobs-home-remedies"
+},
+{
+"date": "2027-06-13",
+"work": "popper1970-normal-science-dangers"
+},
+{
+"date": "2027-06-14",
+"work": "article-f2331e7f8a3e"
+},
+{
+"date": "2027-06-15",
+"work": "global-a-2059be76d05d"
+},
+{
+"date": "2027-06-16",
+"work": "global-a-3bb9e6866fca"
+},
+{
+"date": "2027-06-17",
+"work": "global-a-457da9a82857"
+},
+{
+"date": "2027-06-18",
+"work": "research-method-142454000daf"
+},
+{
+"date": "2027-06-19",
+"work": "global-a-bdac7e718765"
+},
+{
+"date": "2027-06-20",
+"work": "global-despret-intelligence"
+},
+{
+"date": "2027-06-21",
+"work": "research-method-3d6ba2f917a5"
+},
+{
+"date": "2027-06-22",
+"work": "global-a-57dfbae390af"
+},
+{
+"date": "2027-06-23",
+"work": "research-method-6eaf50d44f3e"
+},
+{
+"date": "2027-06-24",
+"work": "global-multilingual-krenak-encounter"
+},
+{
+"date": "2027-06-25",
+"work": "global-multilingual-nakai-cut"
+},
+{
+"date": "2027-06-26",
+"work": "research-method-9be8b2ab7e18"
+},
+{
+"date": "2027-06-27",
+"work": "global-rosa-resonance"
+},
+{
+"date": "2027-06-28",
+"work": "research-method-cee61d344e4b"
+},
+{
+"date": "2027-06-29",
+"work": "global-terada-senses"
+},
+{
+"date": "2027-06-30",
+"work": "global-multilingual-perec-search"
+},
+{
+"date": "2027-07-01",
+"work": "hampate-ba-tradition-vivante-bokundoli-ch8"
+},
+{
+"date": "2027-07-02",
+"work": "krenak-bienal-first-conversation-2019"
+},
+{
+"date": "2027-07-03",
+"work": "global-shen-gelfand"
+},
+{
+"date": "2027-07-04",
+"work": "nakamura-2006-small-living-beings"
+},
+{
+"date": "2027-07-05",
+"work": "global-yanagi-paper"
+},
+{
+"date": "2027-07-06",
+"work": "yamamoto2026-what-is-typography"
+},
+{
+"date": "2027-07-07",
 "work": "global-multilingual-nakai-structure"
+},
+{
+"date": "2027-07-08",
+"work": "global-shen-teaching"
 }
 ]
 }
