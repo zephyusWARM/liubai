@@ -4,6 +4,8 @@
 
 網站：<https://zephyuswarm.github.io/liubai/>
 
+**[頂級洞見來源名單](SOURCES.md)**：最值得挖的書庫、刊物與作者，附維護規則。
+
 ## 內容從哪裡來
 
 - `upstream/`：2026 年 10 月「留白」v47 的完整資料快照，原封不動保存。
