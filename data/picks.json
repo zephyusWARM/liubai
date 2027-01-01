@@ -127,6 +127,31 @@
   "reviewed_on": "2027-01-01"
  },
  {
+  "title": "Buridan's Principle",
+  "url": "https://lamport.azurewebsites.net/pubs/buridan.pdf",
+  "authors": [
+   "Leslie Lamport"
+  ],
+  "source_name": "Leslie Lamport 個人網站",
+  "source_url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+  "language": "en",
+  "published": "2012-02-24",
+  "words": 5000,
+  "read_scope": "全文（1984 年初稿，讀 2012 年修訂版）",
+  "topic": "猶豫與決定",
+  "why_read": "從電腦電路的老毛病推到平交道車禍：只要輸入是連續的，就沒有任何機制能保證在限時內作出二選一的決定。猶豫因此不只是性格弱點，還可能是物理上的必然。",
+  "guide": "注意他怎麼回應兩種直覺解法：「猶豫時就停下」只是把難題往後推一層，因為你還得判斷自己算不算猶豫；「加點隨機」只能防止有人故意製造僵局，擋不住碰巧落入僵局。第四節的飛機與氣球、第六節的量子儀器較技術，可以略讀，但別跳過第七節對「原理」意義的說明。",
+  "caveat": "全文建立在物理過程連續的假設上，他自己承認量子情形沒有一般性證明。平交道事故是否真由此造成，文中也說仍是未解的問題。",
+  "question": "你手上有哪個拖著沒定的決定，其實是兩邊都可以，只是剛好落在分界線附近？",
+  "objection": "定理只說存在某些會卡住的起點，沒說它們多到值得在意；他自己也指出，電路只要多等一點，失敗機率就會急速下降。拿它解釋人的猶豫更是跳躍：人會猶豫，多半是因為後果重大或資訊不足，不是因為物理連續。",
+  "field": "科學與自然",
+  "daily": true,
+  "id": "pick-2f7a4b18fa4a",
+  "total": 23.0,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
   "title": "Scott And Scurvy",
   "url": "https://idlewords.com/2010/03/scott_and_scurvy.htm",
   "authors": [
@@ -251,6 +276,31 @@
   "field": "社會與制度",
   "daily": true,
   "id": "pick-550028d8339f",
+  "total": 22.5,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "Relational Understanding and Instrumental Understanding",
+  "url": "http://davidtall.com/skemp/pdfs/instrumental-relational.pdf",
+  "authors": [
+   "Richard R. Skemp"
+  ],
+  "source_name": "Richard Skemp 紀念網站（David Tall 維護）",
+  "source_url": "http://davidtall.com/skemp/",
+  "language": "en",
+  "published": "1976",
+  "words": 5900,
+  "read_scope": "全文",
+  "topic": "兩種理解",
+  "why_read": "「我懂了」可以指兩件完全不同的事：會照步驟走，或知道為什麼。史坎普進一步說，這不是同一門課教得好不好，而是兩門都叫「數學」的課。",
+  "guide": "最該讀的是「魔鬼代言人」一節，他認真替自己反對的那一方找理由。接著的城市比喻（背路線與畫地圖）能立刻用在任何技能上。",
+  "caveat": "支持證據多為課堂軼事；後來的研究多認為程序熟練與概念理解互相促進，不像文中那樣對立。",
+  "question": "你最有把握的一項能力，是背熟了路線，還是心裡有一張地圖？",
+  "objection": "熟練的程序常是理解的材料，而不是它的替代品：先會算，才有東西可以追問為什麼。把兩者說成兩門不同的學科，可能讓教師過早放棄練習，受害的正是基礎較弱的學生。",
+  "field": "研究與學習",
+  "daily": true,
+  "id": "pick-81ce7a0064e7",
   "total": 22.5,
   "content_notes": [],
   "reviewed_on": "2027-01-01"
@@ -485,6 +535,31 @@
   "reviewed_on": "2027-01-01"
  },
  {
+  "title": "How Do Committees Invent?",
+  "url": "https://www.melconway.com/Home/Committees_Paper.html",
+  "authors": [
+   "Melvin E. Conway"
+  ],
+  "source_name": "Mel Conway 個人網站",
+  "source_url": "https://www.melconway.com/",
+  "language": "en",
+  "published": "1968-04",
+  "words": 3500,
+  "read_scope": "全文",
+  "topic": "組織與設計",
+  "why_read": "「康威定律」的出處：系統的結構會複製設計它的組織的溝通結構。所以組好團隊的那一刻，你已經排除了一整類設計，只是還不知道。",
+  "guide": "名句人人會引，值得讀的是後半：大系統為什麼會瓦解。看他如何從「主管怕被說沒用盡資源」一步步推到過早分工，再推到設計碎裂。",
+  "caveat": "證明很粗略，作者自己也給「證明」加了引號；編譯器階段數等於人數之類的例子近於趣聞。",
+  "question": "你現在參與的計畫，哪些切割其實來自人怎麼坐、誰向誰報告，而不是問題本身？",
+  "objection": "因果也可能相反：問題本身的結構先決定了適合的分工，兩者才會相似。而且他的論證只說明有介面就有協商，把協商當成介面的定義，近乎同義反覆，作者在註解裡也承認可能如此。",
+  "field": "工作與組織",
+  "daily": true,
+  "id": "pick-f9e2d4cdc566",
+  "total": 22.0,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
   "title": "燈下漫筆",
   "url": "https://zh.wikisource.org/wiki/燈下漫筆",
   "authors": [
@@ -512,6 +587,33 @@
   "reviewed_on": "2027-01-01"
  },
  {
+  "title": "On a Certain Blindness in Human Beings",
+  "url": "https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#II__ON_A_CERTAIN_BLINDNESS_IN_HUMAN_BEINGS",
+  "authors": [
+   "William James"
+  ],
+  "source_name": "Project Gutenberg（收於 Talks to Teachers on Psychology）",
+  "source_url": "https://www.gutenberg.org/ebooks/16287",
+  "language": "en",
+  "published": "1899",
+  "words": 7600,
+  "read_scope": "該篇全文（連結直達書中該篇）",
+  "topic": "看不見別人",
+  "why_read": "詹姆斯路過一片醜陋的墾地，只覺得可憐，直到替他駕車的當地人說，大家不開墾這樣的山坳就不快樂。旁觀者不只是知道得少，而且偏偏漏掉讓那種生活值得過的部分。",
+  "guide": "開頭的墾地故事與史蒂文生的提燈男孩，是全文的兩根支柱。中段引文很長，可以挑著讀，但請回到結尾：他的結論是「別急著裁決」，不是「什麼都好」。",
+  "caveat": "文中用「野蠻人」等十九世紀的說法談論原住民，帶有把他人浪漫化的成分；大量引用也使論證推進得慢。",
+  "question": "最近一次你替某人的生活感到惋惜時，有沒有問過對方覺得哪裡最好？",
+  "objection": "他說感受較深的一方較接近真相，但狂熱者與受騙者的感受也很深。若當事人的熱切就足以證明意義，我們便很難說出誰適應了不公平的處境，也很難批評任何人。",
+  "field": "哲學與價值",
+  "daily": true,
+  "id": "pick-23421b7cfbb8",
+  "total": 21.5,
+  "content_notes": [
+   "含十九世紀「野蠻人」等貶抑用語"
+  ],
+  "reviewed_on": "2027-01-01"
+ },
+ {
   "title": "g, a Statistical Myth",
   "url": "https://bactra.org/weblog/523.html",
   "authors": [
@@ -532,6 +634,31 @@
   "field": "研究與學習",
   "daily": true,
   "id": "pick-8f78e4d207e0",
+  "total": 21.5,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "On the cruelty of really teaching computing science",
+  "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD10xx/EWD1036.html",
+  "authors": [
+   "Edsger W. Dijkstra"
+  ],
+  "source_name": "E. W. Dijkstra Archive",
+  "source_url": "https://www.cs.utexas.edu/~EWD/",
+  "language": "en",
+  "published": "1988-12-02",
+  "words": 6100,
+  "read_scope": "全文",
+  "topic": "徹底的新",
+  "why_read": "教學總愛把新東西連到熟悉的東西；戴克斯特拉說，遇到真正前所未有的事物，這正是害人的做法，類比會讓你學不到它新在哪裡。",
+  "guide": "先讀第一部分「徹底的新奇」，這個概念不需要程式背景。再看棋盤與骨牌的例子，它示範了不逐一檢查、只用定義推理的威力。",
+  "caveat": "語氣傲慢，把測試、軟體工程與人工智慧幾乎全盤否定，實務後來並沒有照他的路走。用「類比盛行」解釋中世紀停滯也過於武斷，是修辭而非史學。",
+  "question": "你正在學的東西裡，有哪個熟悉的比喻其實正擋著你？",
+  "objection": "沒有人能真的帶著空白的頭腦學習；他自己也用外語、棋盤與噴射機作比喻來說服聽眾。問題不在類比本身，而在沒有教人指出類比從哪裡開始失效。",
+  "field": "研究與學習",
+  "daily": true,
+  "id": "pick-a5bd6785e454",
   "total": 21.5,
   "content_notes": [],
   "reviewed_on": "2027-01-01"
@@ -639,6 +766,31 @@
   "reviewed_on": "2027-01-01"
  },
  {
+  "title": "The Succession of Forest Trees",
+  "url": "https://www.gutenberg.org/files/9846/9846-h/9846-h.htm#chap06",
+  "authors": [
+   "Henry David Thoreau"
+  ],
+  "source_name": "Project Gutenberg（收於 Excursions）",
+  "source_url": "https://www.gutenberg.org/ebooks/9846",
+  "language": "en",
+  "published": "1860",
+  "words": 6000,
+  "read_scope": "該篇全文（連結直達書中該篇）",
+  "topic": "森林的接班",
+  "why_read": "松林砍掉後為什麼長出橡樹？當時許多人相信種子沉睡百年或憑空而生。梭羅蹲下來找，發現松林底下早就年年有松鼠種下的小橡樹，只是等不到光。",
+  "guide": "把它當成一次推理來讀：他先說出猜想，再挑一片「最不可能有橡樹」的純松林去檢驗。也注意他如何反問古老種子發芽的傳聞，要求對方先排除附近的種源。",
+  "caveat": "這是 1860 年對農民的演講，只觀察了一個地方，也沒有系統抽樣。他不信橡實能在土裡沉睡百年，但並未否定所有種子的長期休眠：文末談老屋地窖的段落，反而主張有些小種子可能辦得到。",
+  "question": "你眼前哪個「突然冒出來」的變化，其實早就在樹蔭下等了很多年？",
+  "objection": "在林下找到橡樹苗，只證明種子天天有人送來，不能證明它們就是伐木後成林的主力；老樹樁萌蘗、火災與土壤差異都沒有被排除，他的「證明」其實只是相容的證據。",
+  "field": "科學與自然",
+  "daily": true,
+  "id": "pick-e672b5d7137c",
+  "total": 21.5,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
   "title": "L’invention mathématique",
   "url": "https://fr.wikisource.org/wiki/Science_et_m%C3%A9thode/Livre_premier,_%C2%A7_III",
   "authors": [
@@ -718,6 +870,32 @@
   "reviewed_on": "2027-01-01"
  },
  {
+  "title": "The Right to Privacy",
+  "url": "https://www.gutenberg.org/files/37368/37368-h/37368-h.htm",
+  "authors": [
+   "Samuel D. Warren",
+   "Louis D. Brandeis"
+  ],
+  "source_name": "Project Gutenberg",
+  "source_url": "https://www.gutenberg.org/ebooks/37368",
+  "language": "en",
+  "published": "1890-12-15",
+  "words": 7219,
+  "read_scope": "正文全文（註腳未逐條讀；通讀 MIT 課程版，連結改用校對較好的古騰堡版）",
+  "topic": "隱私權",
+  "why_read": "隱私權不是自古就有，而是兩位律師在 1890 年為了快照相機與八卦報紙推論出來的。他們證明舊判例表面上在保護財產，實際保護的是人格。",
+  "guide": "重點看他們怎麼拆「財產」這個解釋：日記裡一句沒和太太吃飯毫無價值，法律卻不准公開，那法律到底在保護什麼？最後一節的六條規則也別跳過：前四條劃出這項權利的界線，後兩條說明「內容屬實」和「沒有惡意」都不能當作抗辯。",
+  "caveat": "法律案例密集，中段需要耐心；對八卦讀者的語氣帶有上層階級的道德優越感。",
+  "question": "哪些關於你的事即使完全屬實、也沒有損害名譽，你仍然認為別人無權公開？",
+  "objection": "兩人把保護未發表文字的判例，擴張成對抗一切揭露的權利，等於讓法官不經立法就限制言論。最能利用這項權利的，往往是有錢有勢、最該受報導檢視的人，而「公共利益」的界線他們始終沒說清楚。",
+  "field": "社會與制度",
+  "daily": true,
+  "id": "pick-2024d6ae146f",
+  "total": 21.0,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
   "title": "Academic urban legends",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4232290/",
   "authors": [
@@ -792,6 +970,33 @@
   "content_notes": [
    "對舞妓與中國盲女藝人的冒犯描述",
    "戰時語境，讚賞軍艦並稱希特勒為天才"
+  ],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "On Being Ill",
+  "url": "https://gutenberg.net.au/ebooks15/1500221h.html#ch3",
+  "authors": [
+   "Virginia Woolf"
+  ],
+  "source_name": "Project Gutenberg Australia（收於 The Moment and Other Essays）",
+  "source_url": "https://gutenberg.net.au/",
+  "language": "en",
+  "published": "1930",
+  "words": 4390,
+  "read_scope": "該篇全文（連結直達書中該篇）",
+  "topic": "病中所見",
+  "why_read": "戀愛有莎士比亞代言，頭痛卻連現成的詞都沒有。吳爾芙從這個缺口出發，寫生病如何讓人離開「直立者的軍隊」，第一次有空看見天空，以及它對我們毫不在意。",
+  "guide": "句子很長，不妨慢讀或出聲讀。最值得停下來的是她對同情的看法：沒有人能真正陪另一個人走完全程，而她竟覺得這樣比較好。",
+  "caveat": "本文 1926 年初刊於雜誌，1930 年修訂後單獨出版，這裡是後來文集所收的版本。全文靠聯想推進，結尾轉去談一部維多利亞時代的家族傳記，較難進入；寫的也是有人服侍的臥床，不是貧病交迫的處境。",
+  "question": "上次生病時，你注意到了哪件健康時從來看不見的事？",
+  "objection": "她寫的是會退燒的病。對長期劇痛或重症者，病床帶來的未必是清明與自由，更可能是世界縮小；而「沒有同情也好」也只有確知有人照料的人才說得輕鬆。",
+  "field": "文學與語言",
+  "daily": true,
+  "id": "pick-c54be3ae31a9",
+  "total": 21.0,
+  "content_notes": [
+   "談及疾病與死亡"
   ],
   "reviewed_on": "2027-01-01"
  },
@@ -1083,6 +1288,56 @@
   "reviewed_on": "2027-01-01"
  },
  {
+  "title": "Thought as a Technology",
+  "url": "https://cognitivemedium.com/tat/index.html",
+  "authors": [
+   "Michael Nielsen"
+  ],
+  "source_name": "Cognitive Medium",
+  "source_url": "https://cognitivemedium.com/",
+  "language": "en",
+  "published": "2016-11",
+  "words": 4300,
+  "read_scope": "全文文字（兩段原型示範影片未觀看）",
+  "topic": "思考的工具",
+  "why_read": "好的介面不只幫你更快做完事，它會給你新的思考零件。作者把專家腦中「不好意思說出口」的圖像，視為設計新工具最豐富的礦脈。",
+  "guide": "中段引 Thurston 與 Sussman 的例子最關鍵：專家實際想的，和他們教給學生的，是兩回事。結尾把「外包答案」與「改變能想的念頭」對照，正好拿來檢視今天的 AI 工具。",
+  "caveat": "兩個物理原型以影片呈現，沒有基礎力學背景會看得吃力；作者也承認它們只是粗略草稿，沒有使用者研究佐證。",
+  "question": "你腦中有沒有一種很好用、卻從沒告訴過別人的想像方式？",
+  "objection": "專家的圖像之所以好用，可能是因為背後已有多年的演算訓練；把圖像直接交給新手，給的只是結論的外觀。作者沒有檢驗使用者是否真的想得不同，只能說這是設計信念。",
+  "field": "科技與人工智慧",
+  "daily": true,
+  "id": "pick-0881eec00940",
+  "total": 20.0,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "The New Wilderness",
+  "url": "https://idlewords.com/2019/06/the_new_wilderness.htm",
+  "authors": [
+   "Maciej Cegłowski"
+  ],
+  "source_name": "Idle Words",
+  "source_url": "https://idlewords.com/",
+  "language": "en",
+  "published": "2019-06-10",
+  "words": 2200,
+  "read_scope": "全文",
+  "topic": "環境隱私",
+  "why_read": "他替一種從前不需要名字的東西命名：日常瑣事不被記錄的「環境隱私」。它不屬於任何個人，而像空氣一樣是環境的性質，所以「同意條款」根本保護不了它。",
+  "guide": "注意他如何區分「資料有沒有被妥善保管」與「為什麼有這麼多資料需要保管」。中段借荒野保護史說明：某些東西要到快消失時，法律才學會看見。",
+  "caveat": "對 Google 與 Facebook 的措辭辛辣，民主會因此受損的部分作者自稱是猜想，環境法的類比他也註明早有學者提出。史實有粗略處：1864 年是把優勝美地交給加州保護，第一座國家公園是 1872 年的黃石；含鉛汽油推高全球犯罪率也仍有爭議，不是定論。",
+  "question": "如果今天一整天都沒有留下任何紀錄，你會有哪些言行不同？",
+  "objection": "汙染有可測量的傷害，環境隱私的損失卻多半說不出誰受了什麼害；若連無害的紀錄也要限制，界線便很難畫。公開場合的紀錄也保護弱者，例如留下權力濫用的證據。",
+  "field": "科技與人工智慧",
+  "daily": true,
+  "id": "pick-0e67b557f3dc",
+  "total": 20.0,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
   "title": "Univalent Foundations",
   "url": "https://www.math.ias.edu/vladimir/sites/math.ias.edu.vladimir/files/2014_IAS.pdf",
   "authors": [
@@ -1183,6 +1438,31 @@
   "reviewed_on": "2027-01-01"
  },
  {
+  "title": "Of Friendship",
+  "url": "https://www.gutenberg.org/files/575/575-h/575-h.htm#link2H_4_0027",
+  "authors": [
+   "Francis Bacon"
+  ],
+  "source_name": "Project Gutenberg（收於 Essays）",
+  "source_url": "https://www.gutenberg.org/ebooks/575",
+  "language": "en",
+  "published": "1625",
+  "words": 2580,
+  "read_scope": "該篇全文（連結直達書中該篇）",
+  "topic": "朋友的用處",
+  "why_read": "培根把友情拆成三種功用，第二種最出人意料：朋友不必給建議，光是要把想法說給他聽，你就會變得比原來的自己聰明。",
+  "guide": "四百年前的英文較拗口，羅馬帝王那段史例可以快讀。請留意後半他為何反對「這件事問甲、那件事問乙」，以及哪些話只有朋友能替你說。",
+  "caveat": "從「功用」談友情，語氣偏向宮廷與男性世界。他舉的幾對羅馬例子也很可疑：布魯圖斯正是把凱撒引去送死的人，塞揚努斯後來被提比略處死，很難說是友情可貴的證明。",
+  "question": "有誰能對你說出你一直在奉承自己的那件事？",
+  "objection": "培根自己說，對著雕像講話也勝過悶在心裡；若真如此，讓人變聰明的是把想法說出來，而不是朋友。他最精彩的論點，反而削弱了全文的主張。",
+  "field": "哲學與價值",
+  "daily": true,
+  "id": "pick-61368ab04479",
+  "total": 20.0,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
   "title": "What writers really do when they write",
   "url": "https://www.theguardian.com/books/2017/mar/04/what-writers-really-do-when-they-write",
   "authors": [
@@ -1205,6 +1485,33 @@
   "id": "pick-623cf7d6bc3b",
   "total": 20.0,
   "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "On Caregiving",
+  "url": "https://www.harvardmagazine.com/2010/07/on-caregiving",
+  "authors": [
+   "Arthur Kleinman"
+  ],
+  "source_name": "Harvard Magazine",
+  "source_url": "https://www.harvardmagazine.com/",
+  "language": "en",
+  "published": "2010-07-01",
+  "words": 2662,
+  "read_scope": "全文（雜誌整合自作者兩篇短文的版本）",
+  "topic": "照顧一個人",
+  "why_read": "一位醫師人類學家照顧失智失明的妻子，更加確信照護和醫療的關係，遠比大眾與醫學教育者以為的少。他認為人不是先有愛心才去照顧，而是在一件件小事裡做著做著，才成為照顧者。",
+  "guide": "中段早餐與找鞋子的場景，是全文論證的證據，不只是抒情。接著看他如何拿「負擔」「因應」等專業詞彙，對照實際做這些事的感受。",
+  "caveat": "作者有家人、資源與看護支持，處境並非人人可比；對華人修身觀的引用很概括，也較少談到照顧工作多由女性承擔。",
+  "question": "你曾經因為先去做了，才對某個人產生感情或責任嗎？",
+  "objection": "把照顧說成使人更完整的道德修養，容易讓制度缺席變得可以接受：許多人是因為沒有選擇才照顧，換來的是貧困與耗竭。做了不一定生出情感，也可能生出怨恨。",
+  "field": "照顧與生活",
+  "daily": true,
+  "id": "pick-659838e21907",
+  "total": 20.0,
+  "content_notes": [
+   "描寫失智症病程，並提到病人說出輕生的話"
+  ],
   "reviewed_on": "2027-01-01"
  },
  {
@@ -1278,6 +1585,32 @@
   "field": "研究與學習",
   "daily": true,
   "id": "pick-940551c3b81e",
+  "total": 20.0,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "Research Debt",
+  "url": "https://distill.pub/2017/research-debt/",
+  "authors": [
+   "Chris Olah",
+   "Shan Carter"
+  ],
+  "source_name": "Distill",
+  "source_url": "https://distill.pub/",
+  "language": "en",
+  "published": "2017-03-22",
+  "words": 1700,
+  "read_scope": "全文（不含頁尾註解與參考資料）",
+  "topic": "研究的債",
+  "why_read": "入門很苦，常被當成學問深的證明；這篇說那多半是前人欠下的整理工作。想法沒有被消化好，每個後來者就得各自重付一次理解的代價。",
+  "guide": "抓住「一個人解釋、很多人理解」這個不對稱：它說明為什麼多花力氣講清楚，總體上划算。再看作者怎麼診斷沒人做的原因：他們說想做的人其實很多，缺的是職位、訓練和承認。",
+  "caveat": "Distill 期刊已於 2021 年宣布無限期休刊，編輯團隊並承認，當初以為辦期刊能替這類工作爭取學術承認的想法並不成立。本文幾乎沒有資料，主要靠比喻與作者的經驗。",
+  "question": "你的領域裡，哪個觀念是每個新人都要自己重新想通一次的？",
+  "objection": "自己掙扎著爬上山，往往正是理解形成的過程；把路鋪平可能讓人以為懂了。而且觀念要經過許多人使用才知道怎樣整理最好，太早「還債」反而會把不成熟的框架固定下來。",
+  "field": "研究與學習",
+  "daily": true,
+  "id": "pick-9a21bd3f1dad",
   "total": 20.0,
   "content_notes": [],
   "reviewed_on": "2027-01-01"
@@ -1695,6 +2028,31 @@
   "reviewed_on": "2027-01-01"
  },
  {
+  "title": "Talking About Large Language Models",
+  "url": "https://arxiv.org/abs/2212.03551",
+  "authors": [
+   "Murray Shanahan"
+  ],
+  "source_name": "arXiv（作者公開版）",
+  "source_url": "https://arxiv.org/",
+  "language": "en",
+  "published": "2023-02-16",
+  "words": 8319,
+  "read_scope": "正文全文（第 5 版，不含參考文獻）",
+  "topic": "怎麼談論模型",
+  "why_read": "你問模型誰先登上月球，它真正回答的是另一個問題：這串文字之後最可能接什麼？夏納漢用這個區分檢查「知道」「相信」「推理」幾個詞何時只是方便的說法。",
+  "guide": "重點是他分開「語言模型本身」與「包含它的整個系統」，許多爭論其實是把兩者混為一談。後面談影像、機器人與微調的幾節，可以當成同一問題的逐步加難。",
+  "caveat": "2023 年初定稿，所舉系統已舊；主張寫得審慎，但「接下一個詞」的句式反覆出現，讀來有些重複。",
+  "question": "如果一個系統能查證、更正自己說過的話，你會願意說它「相信」某件事嗎？",
+  "objection": "「它其實只是在預測下一個詞」描述的是訓練目標，不是內部機制；就像說人腦只是在傳遞電訊號，並不能排除其中形成了近似信念的結構。這個問題要靠打開模型研究，不能靠重述任務定義解決。",
+  "field": "科技與人工智慧",
+  "daily": true,
+  "id": "pick-bd6dd4eeabd9",
+  "total": 19.5,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
   "title": "专访项飙（上）｜“流动”的革命：跨国移民网络的基础设施",
   "url": "https://www.thepaper.cn/newsDetail_forward_6861844",
   "authors": [
@@ -1741,6 +2099,31 @@
   "field": "科技與人工智慧",
   "daily": true,
   "id": "pick-fd9ea3723555",
+  "total": 19.5,
+  "content_notes": [],
+  "reviewed_on": "2027-01-01"
+ },
+ {
+  "title": "Organizations as Action Generators",
+  "url": "https://pages.stern.nyu.edu/~wstarbuc/Actgens.htm",
+  "authors": [
+   "William H. Starbuck"
+  ],
+  "source_name": "William H. Starbuck 紐約大學個人頁面",
+  "source_url": "https://pages.stern.nyu.edu/~wstarbuc/",
+  "language": "en",
+  "published": "1983-02",
+  "words": 7125,
+  "read_scope": "正文全文（不含參考文獻）",
+  "topic": "組織為何不變",
+  "why_read": "我們以為組織先看見問題才行動；史塔巴克說多半相反：例行行動早就在跑，問題是事後造出來替它辯護的。越成功的程序，越會遮住它看不見的那一塊。",
+  "guide": "先讀瑞典計算機公司 Facit 的故事：它把機械計算機做到極致，瀕臨破產時還關掉了訂單接不完的部門。之後把「問題、威脅、機會」都當成辯護詞來看，理論就好懂了。",
+  "caveat": "社會學期刊論文，引註密集、術語不少；主要案例只有一家公司，引用的部分心理學實驗也較早，說服力不一。",
+  "question": "你所在的團隊，有哪件事是每週照做、卻沒人說得出它在解決什麼？",
+  "objection": "問題常是事後編出來的，不等於例行行動沒有道理：程序也可能是過去解決問題後留下的記憶。作者研究的多是瀕臨崩潰的組織，從失敗者回推，自然處處看見盲目。",
+  "field": "工作與組織",
+  "daily": true,
+  "id": "pick-fe61c8ef3265",
   "total": 19.5,
   "content_notes": [],
   "reviewed_on": "2027-01-01"
